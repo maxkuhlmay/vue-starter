@@ -1,0 +1,6 @@
+#FileLock
+#Tue Oct 14 14:04:00 CEST 2025
+server=127.0.1.1\:44495
+hostName=parrot
+method=file
+id=199e29b1b900d7797f51f1f4df7f83c272b55a95b70

@@ -1,0 +1,47 @@
+14-Oct-2025 14:03:34.014 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Server Version:        Apache Tomcat/9.0.109
+14-Oct-2025 14:03:34.019 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 1 2025 12:15:33 UTC
+14-Oct-2025 14:03:34.019 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.109.0
+14-Oct-2025 14:03:34.019 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+14-Oct-2025 14:03:34.019 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.12.32-amd64
+14-Oct-2025 14:03:34.020 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Architektur:           amd64
+14-Oct-2025 14:03:34.020 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /home/maxkuhlmay/.sdkman/candidates/java/17.0.12-zulu
+14-Oct-2025 14:03:34.020 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.12+7-LTS
+14-Oct-2025 14:03:34.020 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Hersteller:        Azul Systems, Inc.
+14-Oct-2025 14:03:34.020 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat
+14-Oct-2025 14:03:34.020 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat
+14-Oct-2025 14:03:34.034 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+14-Oct-2025 14:03:34.034 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+14-Oct-2025 14:03:34.034 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+14-Oct-2025 14:03:34.034 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+14-Oct-2025 14:03:34.034 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+14-Oct-2025 14:03:34.034 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/conf/logging.properties
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dmagnolia.resources.dir=/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/light-modules
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Xms64M
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Xmx2048M
+14-Oct-2025 14:03:34.036 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.awt.headless=true
+14-Oct-2025 14:03:34.036 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+14-Oct-2025 14:03:34.036 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat
+14-Oct-2025 14:03:34.036 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat
+14-Oct-2025 14:03:34.036 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/temp
+14-Oct-2025 14:03:34.038 INFORMATION [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+14-Oct-2025 14:03:34.377 INFORMATION [main] org.apache.coyote.AbstractProtocol.init Initialisiere ProtocolHandler["http-nio-8080"]
+14-Oct-2025 14:03:34.416 INFORMATION [main] org.apache.catalina.startup.Catalina.load Server initialization in [616] milliseconds
+14-Oct-2025 14:03:34.483 INFORMATION [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+14-Oct-2025 14:03:34.484 INFORMATION [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.109]
+14-Oct-2025 14:03:34.493 INFORMATION [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploye Web-Applikations-Verzeichnis [/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/ROOT]
+14-Oct-2025 14:03:34.729 INFORMATION [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/ROOT] has finished in [234] ms
+14-Oct-2025 14:03:34.729 INFORMATION [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploye Web-Applikations-Verzeichnis [/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor]
+14-Oct-2025 14:04:19.869 INFORMATION [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor] has finished in [45.140] ms
+14-Oct-2025 14:04:19.869 INFORMATION [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploye Web-Applikations-Verzeichnis [/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaPublic]
+14-Oct-2025 14:04:53.485 INFORMATION [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaPublic] has finished in [33.616] ms
+14-Oct-2025 14:04:53.488 INFORMATION [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+14-Oct-2025 14:04:53.505 INFORMATION [main] org.apache.catalina.startup.Catalina.start Server startup in [79088] milliseconds
+14-Oct-2025 14:07:34.068 WARNUNG [http-nio-8080-exec-7] com.vaadin.event.EventRouter.addListener Adding listeners with type Object is deprecated, event listener should extend SerializableEventListener
+14-Oct-2025 14:07:34.238 WARNUNG [http-nio-8080-exec-7] com.vaadin.event.EventRouter.addListener Adding listeners with type Object is deprecated, event listener should extend SerializableEventListener

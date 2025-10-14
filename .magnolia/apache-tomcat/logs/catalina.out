@@ -1,0 +1,1023 @@
+NOTE: Picked up JDK_JAVA_OPTIONS:  --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+14-Oct-2025 14:03:34.014 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Server Version:        Apache Tomcat/9.0.109
+14-Oct-2025 14:03:34.019 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 1 2025 12:15:33 UTC
+14-Oct-2025 14:03:34.019 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.109.0
+14-Oct-2025 14:03:34.019 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+14-Oct-2025 14:03:34.019 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.12.32-amd64
+14-Oct-2025 14:03:34.020 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Architektur:           amd64
+14-Oct-2025 14:03:34.020 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /home/maxkuhlmay/.sdkman/candidates/java/17.0.12-zulu
+14-Oct-2025 14:03:34.020 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.12+7-LTS
+14-Oct-2025 14:03:34.020 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Hersteller:        Azul Systems, Inc.
+14-Oct-2025 14:03:34.020 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat
+14-Oct-2025 14:03:34.020 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat
+14-Oct-2025 14:03:34.034 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+14-Oct-2025 14:03:34.034 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+14-Oct-2025 14:03:34.034 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+14-Oct-2025 14:03:34.034 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+14-Oct-2025 14:03:34.034 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+14-Oct-2025 14:03:34.034 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/conf/logging.properties
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dmagnolia.resources.dir=/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/light-modules
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Xms64M
+14-Oct-2025 14:03:34.035 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Xmx2048M
+14-Oct-2025 14:03:34.036 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.awt.headless=true
+14-Oct-2025 14:03:34.036 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+14-Oct-2025 14:03:34.036 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat
+14-Oct-2025 14:03:34.036 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat
+14-Oct-2025 14:03:34.036 INFORMATION [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/temp
+14-Oct-2025 14:03:34.038 INFORMATION [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+14-Oct-2025 14:03:34.377 INFORMATION [main] org.apache.coyote.AbstractProtocol.init Initialisiere ProtocolHandler["http-nio-8080"]
+14-Oct-2025 14:03:34.416 INFORMATION [main] org.apache.catalina.startup.Catalina.load Server initialization in [616] milliseconds
+14-Oct-2025 14:03:34.483 INFORMATION [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+14-Oct-2025 14:03:34.484 INFORMATION [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.109]
+14-Oct-2025 14:03:34.493 INFORMATION [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploye Web-Applikations-Verzeichnis [/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/ROOT]
+14-Oct-2025 14:03:34.729 INFORMATION [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/ROOT] has finished in [234] ms
+14-Oct-2025 14:03:34.729 INFORMATION [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploye Web-Applikations-Verzeichnis [/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor]
+Initializing Log4J
+2025-10-14 14:03:44,612 INFO  info.magnolia.init.MagnoliaServletContextListener : Property sources loaded: [DefaultMagnoliaConfigurationProperties with sources: [SystemPropertySource][EnvironmentPropertySource][ServletContextPropertySource from WEB-INF/config/magnoliaAuthor/magnolia.properties][ServletContextPropertySource from WEB-INF/config/magnoliaAuthor/magnolia.properties][ServletContextPropertySource from WEB-INF/config/default/magnolia.properties][ModulePropertiesSource from modules [core, dam, dam-api, freemarker-support, periscope-api, spa-lm, speech-recognizer, categorization-support, ce-product-descriptor, imaging-support, publishing-core, resource-loader, rest-integration, ui-vaadin-common-widgetsets, config, i18n, publishing-receiver, publishing-sender, rest-services, cache, content-types, password-manager-core, periscope-core, rendering, ui-framework-core, virtual-uri, content-types-jcr, dam-jcr, ehcache3, imaging, javascript-models, spa-rendering, tasks-app, templating, ui-framework-jcr, ui-mediaeditor, pages-jcr-rest, resources, rest-client, ui-framework, magnolia-resources-templating, scheduler, site, dam-templating, magnolia-usage-metrics, mte-imaging, site-jcr, site-spa-rendering, site-themes, task-management, admincentral, about-app, cache-app, definitions-app, groovy, jcr-browser, messages-app, resources-app, security-app, ui-admincentral, content-importer, dam-imaging, jcr-tools, log-tools, mail, pages-app, password-manager-app, publishing-app, ui-contentapp, cache-browser-app, dam-app-core, form, rest-client-app, rest-content-delivery, dam-app-jcr, magnolia-rest-jcr-delivery, mte, categorization, mtk2, categories-app, lang-cs, lang-de, lang-es, lang-fr, lang-hr, lang-it, lang-ja, lang-ko, lang-nl, lang-pl, lang-zh_CN, lang-zh_TW, webapp]][InitPathsPropertySource]]
+---------------------------------------------
+MAGNOLIA LICENSE
+---------------------------------------------
+Version number : 6.3.16
+Core version   : 6.3.16
+Build          : 8. October 2025 (rev. fcdc369772000e81d58f9b3371683208c7017e75 of UNKNOWN)
+Edition        : Community Edition
+Provider       : Magnolia International Ltd. (info@magnolia-cms.com)
+2025-10-14 14:03:44,632 INFO  info.magnolia.cms.beans.config.ConfigLoader       : Initializing content repositories
+2025-10-14 14:03:44,632 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading JCR
+2025-10-14 14:03:44,646 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading JCR magnolia
+2025-10-14 14:03:44,682 INFO  info.magnolia.jackrabbit.ProviderImpl             : Loading repository at /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor/repositories/magnolia (config file: /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/config/repo-conf/jackrabbit-bundle-h2-search.xml) - cluster id: "<unset>"
+2025-10-14 14:03:47,418 INFO  info.magnolia.jackrabbit.ProviderImpl             : Registering prefix [mgnl] with URI https://www.magnolia-cms.com/jcr/mgnl
+2025-10-14 14:03:49,623 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace mgnlVersion (logical name magnolia-mgnlVersion).
+2025-10-14 14:03:49,629 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace default (logical name default).
+2025-10-14 14:03:49,634 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace mgnlSystem (logical name magnolia-mgnlSystem).
+2025-10-14 14:03:50,696 INFO  info.magnolia.context.LifeTimeJCRSessionUtil      : Will handle lifetime sessions because the system context is of type interface info.magnolia.context.ThreadDependentSystemContext
+2025-10-14 14:03:57,184 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: /server does not exist, will return a new instance of class info.magnolia.cms.beans.config.ServerConfiguration.
+2025-10-14 14:03:57,313 INFO  info.magnolia.health.JcrDataStoreHealthCheck      : registered health check agent for jcr datastore.
+2025-10-14 14:03:57,351 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: /server/auditLogging does not exist, will return a new instance of class info.magnolia.audit.AuditLoggingManager.
+2025-10-14 14:03:57,867 INFO  info.magnolia.module.webapp.WebappVersionHandler  : Content was not found in the repository, will bootstrap web-app.
+2025-10-14 14:03:57,876 INFO  info.magnolia.module.ui.ModuleManagerNullUI       : \n*********************************************************************************************************\n*                                                                                                       *\n* Magnolia needs module updates or installs, and the magnolia.update.auto property is set to true,      *\n* so they will be applied automatically now.                                                            *\n*                                                                                                       *\n*********************************************************************************************************
+2025-10-14 14:03:57,878 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace profiles (logical name profiles).
+2025-10-14 14:03:58,256 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace resources (logical name resources).
+2025-10-14 14:03:58,541 INFO  info.magnolia.jackrabbit.ProviderImpl             : Custom node types registered using /mgnl-nodetypes/magnolia-keystore-nodetypes.xml
+2025-10-14 14:03:58,644 INFO  info.magnolia.jackrabbit.ProviderImpl             : Registered nodetype mgnl:password on repository magnolia
+2025-10-14 14:03:58,645 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace keystore (logical name keystore).
+2025-10-14 14:03:58,940 INFO  info.magnolia.jackrabbit.ProviderImpl             : Custom node types registered using /mgnl-nodetypes/magnolia-dam-nodetypes.cnd
+2025-10-14 14:03:58,963 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace dam (logical name dam).
+2025-10-14 14:03:59,259 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace imaging (logical name imaging).
+2025-10-14 14:03:59,340 INFO  info.magnolia.jackrabbit.ProviderImpl             : Custom node types registered using /mgnl-nodetypes/tasks-nodetypes.xml
+2025-10-14 14:03:59,361 INFO  info.magnolia.jackrabbit.ProviderImpl             : Registered nodetype mgnl:task on repository magnolia
+2025-10-14 14:03:59,361 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace tasks (logical name tasks).
+2025-10-14 14:03:59,668 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace scripts (logical name scripts).
+2025-10-14 14:03:59,956 INFO  info.magnolia.jackrabbit.ProviderImpl             : Custom node types registered using /mgnl-nodetypes/magnolia-message-nodetypes.cnd
+2025-10-14 14:03:59,979 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace messages (logical name messages).
+2025-10-14 14:04:00,254 INFO  info.magnolia.jackrabbit.ProviderImpl             : Custom node types registered using /mgnl-nodetypes/magnolia-category-nodetypes.cnd
+2025-10-14 14:04:00,271 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace category (logical name category).
+2025-10-14 14:04:00,767 WARN  info.magnolia.module.InstallContextImpl           : [13/572 tasks - Magnolia Core Module (version 6.3.16)]> Please set the config:/server/defaultBaseUrl property to a full URL to be used when generating absolute URLs for external systems.
+2025-10-14 14:04:00,866 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.cms.security.SecuritySupport from node /server/security
+2025-10-14 14:04:02,104 ERROR info.magnolia.cms.security.SecurityUtil           : Invalid key length: [null], falling back to 4096.
+2025-10-14 14:04:02,543 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.cms.beans.config.ServerConfiguration from node /server
+2025-10-14 14:04:02,546 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.cms.security.SecuritySupport from node /server/security
+2025-10-14 14:04:02,564 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.audit.AuditLoggingManager from node /server/auditLogging
+2025-10-14 14:04:03,535 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/cache/config/compression/voters/contentType/allowed
+2025-10-14 14:04:03,545 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.cms.beans.config.ServerConfiguration from node /server
+2025-10-14 14:04:03,553 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/cache/config/contentCaching/defaultPageCache/browserCachePolicy/policies/resources/voters/contentType/allowed
+2025-10-14 14:04:03,557 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/cache/config/contentCaching/defaultPageCache/browserCachePolicy/policies/dontCachePages/voters/contentType/allowed
+2025-10-14 14:04:04,548 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.cms.beans.config.ServerConfiguration from node /server
+2025-10-14 14:04:05,653 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/rendering/renderers/freemarker/contextAttributes
+2025-10-14 14:04:05,730 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /server/filters/virtualURI
+2025-10-14 14:04:06,681 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /server/filters/trustedProxyHeaders
+2025-10-14 14:04:06,683 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.cms.beans.config.ServerConfiguration from node /server
+2025-10-14 14:04:07,661 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /server/filters/uriSecurity/bypasses/login
+2025-10-14 14:04:07,684 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/ui-admincentral/commands/default/delete
+2025-10-14 14:04:07,685 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.cms.beans.config.ServerConfiguration from node /server
+2025-10-14 14:04:07,696 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/ui-admincentral/config/appLauncherLayout
+2025-10-14 14:04:07,715 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /server/filters/securityCallback/clientCallbacks/form
+2025-10-14 14:04:07,740 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/ui-admincentral/messageViews/longRunning
+2025-10-14 14:04:08,375 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/ui-admincentral/apps/configuration/subApps/browser/actions/saveItemProperty
+2025-10-14 14:04:08,687 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.cms.beans.config.ServerConfiguration from node /server
+2025-10-14 14:04:09,645 INFO  info.magnolia.importexport.Bootstrapper           : Trying to initialize repositories from: \n    /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/bootstrap/author\n    /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/bootstrap/common
+2025-10-14 14:04:09,650 INFO  info.magnolia.importexport.Bootstrapper           : Repository [imaging] has been initialized.
+2025-10-14 14:04:09,650 INFO  info.magnolia.importexport.Bootstrapper           : Repository [magnolia-mgnlSystem] has been initialized.
+2025-10-14 14:04:09,651 INFO  info.magnolia.importexport.Bootstrapper           : Trying to import content from 1 files into repository [website]
+2025-10-14 14:04:09,655 INFO  info.magnolia.importexport.Bootstrapper           : Repository [website] has been initialized.
+2025-10-14 14:04:09,656 INFO  info.magnolia.importexport.Bootstrapper           : Repository [category] has been initialized.
+2025-10-14 14:04:09,656 INFO  info.magnolia.importexport.Bootstrapper           : Repository [users] has been initialized.
+2025-10-14 14:04:09,657 INFO  info.magnolia.importexport.Bootstrapper           : Repository [resources] has been initialized.
+2025-10-14 14:04:09,657 INFO  info.magnolia.importexport.Bootstrapper           : Repository [config] has been initialized.
+2025-10-14 14:04:09,658 INFO  info.magnolia.importexport.Bootstrapper           : Trying to import content from 1 files into repository [dam]
+2025-10-14 14:04:09,680 INFO  info.magnolia.importexport.Bootstrapper           : Repository [dam] has been initialized.
+2025-10-14 14:04:09,681 INFO  info.magnolia.importexport.Bootstrapper           : Repository [userroles] has been initialized.
+2025-10-14 14:04:09,681 INFO  info.magnolia.importexport.Bootstrapper           : Repository [scripts] has been initialized.
+2025-10-14 14:04:09,682 INFO  info.magnolia.importexport.Bootstrapper           : Repository [messages] has been initialized.
+2025-10-14 14:04:09,682 INFO  info.magnolia.importexport.Bootstrapper           : Repository [tasks] has been initialized.
+2025-10-14 14:04:09,682 INFO  info.magnolia.importexport.Bootstrapper           : Repository [keystore] has been initialized.
+2025-10-14 14:04:09,683 INFO  info.magnolia.importexport.Bootstrapper           : Repository [magnolia-mgnlVersion] has been initialized.
+2025-10-14 14:04:09,683 INFO  info.magnolia.importexport.Bootstrapper           : Repository [default] has been initialized.
+2025-10-14 14:04:09,683 INFO  info.magnolia.importexport.Bootstrapper           : Repository [profiles] has been initialized.
+2025-10-14 14:04:09,684 INFO  info.magnolia.importexport.Bootstrapper           : Repository [usergroups] has been initialized.
+2025-10-14 14:04:09,890 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module core 6.3.16
+2025-10-14 14:04:09,893 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module dam 4.0.11
+2025-10-14 14:04:09,894 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module dam-api 4.0.11
+2025-10-14 14:04:09,894 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module freemarker-support 6.3.16
+2025-10-14 14:04:09,895 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module periscope-api 2.0.1
+2025-10-14 14:04:09,895 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module spa-lm 1.0.0
+2025-10-14 14:04:09,895 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module speech-recognizer 2.0.1
+2025-10-14 14:04:09,895 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module categorization-support 3.0.1
+2025-10-14 14:04:09,896 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ce-product-descriptor 6.3.16
+2025-10-14 14:04:09,896 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module imaging-support 4.0.4
+2025-10-14 14:04:09,896 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module publishing-core 2.0.4
+2025-10-14 14:04:09,898 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module resource-loader 6.3.16
+2025-10-14 14:04:09,898 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module rest-integration 3.1.5
+2025-10-14 14:04:09,901 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ui-vaadin-common-widgetsets 6.3.16
+2025-10-14 14:04:09,901 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module config 6.3.16
+2025-10-14 14:04:09,902 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module i18n 6.3.16
+2025-10-14 14:04:09,903 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module publishing-receiver 2.0.4
+2025-10-14 14:04:09,904 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module publishing-sender 2.0.4
+2025-10-14 14:04:09,904 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module rest-services 3.1.5
+2025-10-14 14:04:09,905 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module cache 6.0.5
+2025-10-14 14:04:09,911 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module content-types 2.0.1
+2025-10-14 14:04:09,912 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module password-manager-core 2.0.0
+2025-10-14 14:04:09,914 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module periscope-core 2.0.1
+2025-10-14 14:04:09,917 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module rendering 6.3.16
+2025-10-14 14:04:09,918 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ui-framework-core 6.3.16
+2025-10-14 14:04:09,919 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module virtual-uri 6.3.16
+2025-10-14 14:04:09,919 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module content-types-jcr 2.0.1
+2025-10-14 14:04:09,920 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module dam-jcr 4.0.11
+2025-10-14 14:04:09,920 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ehcache3 6.0.5
+2025-10-14 14:04:09,920 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module imaging 4.0.4
+2025-10-14 14:04:09,922 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module javascript-models 3.0.0
+2025-10-14 14:04:09,925 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module spa-rendering 6.3.8
+2025-10-14 14:04:09,925 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module tasks-app 6.3.2
+2025-10-14 14:04:09,925 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module templating 6.3.16
+2025-10-14 14:04:09,926 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ui-framework-jcr 6.3.16
+2025-10-14 14:04:09,930 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ui-mediaeditor 6.3.16
+2025-10-14 14:04:09,931 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module pages-jcr-rest 6.3.8
+2025-10-14 14:04:09,931 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module resources 4.0.4
+2025-10-14 14:04:09,934 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module rest-client 3.0.3
+2025-10-14 14:04:09,935 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ui-framework 6.3.16
+2025-10-14 14:04:09,936 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module magnolia-resources-templating 4.0.4
+2025-10-14 14:04:09,937 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module scheduler 3.0.0
+2025-10-14 14:04:09,940 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module site 2.0.2
+2025-10-14 14:04:09,941 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module dam-templating 4.0.11
+2025-10-14 14:04:09,942 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module magnolia-usage-metrics 2.1.0
+2025-10-14 14:04:09,943 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module mte-imaging 3.0.2
+2025-10-14 14:04:09,944 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module site-jcr 2.0.2
+2025-10-14 14:04:09,946 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module site-spa-rendering 6.3.8
+2025-10-14 14:04:09,946 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module site-themes 2.0.1
+2025-10-14 14:04:09,947 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module task-management 2.0.2
+2025-10-14 14:04:09,950 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module admincentral 6.3.7
+2025-10-14 14:04:09,957 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module about-app 6.3.1
+2025-10-14 14:04:09,958 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module cache-app 6.0.5
+2025-10-14 14:04:09,959 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module definitions-app 3.0.5
+2025-10-14 14:04:09,959 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module groovy 4.0.0
+2025-10-14 14:04:09,959 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module jcr-browser 6.3.16
+2025-10-14 14:04:09,960 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module messages-app 6.3.0
+2025-10-14 14:04:09,960 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module resources-app 4.0.4
+2025-10-14 14:04:09,961 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module security-app 7.0.3
+2025-10-14 14:04:09,961 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ui-admincentral 6.3.0
+2025-10-14 14:04:09,963 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module content-importer 2.0.0
+2025-10-14 14:04:09,965 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module dam-imaging 4.0.11
+2025-10-14 14:04:09,965 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module jcr-tools 2.0.0
+2025-10-14 14:04:09,966 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module log-tools 2.0.0
+2025-10-14 14:04:09,966 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module mail 6.0.0
+2025-10-14 14:04:09,972 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module pages-app 6.3.8
+2025-10-14 14:04:09,973 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module password-manager-app 2.0.0
+2025-10-14 14:04:09,973 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module publishing-app 2.0.4
+2025-10-14 14:04:09,974 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ui-contentapp 6.3.16
+2025-10-14 14:04:09,976 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module cache-browser-app 6.0.5
+2025-10-14 14:04:09,977 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module dam-app-core 4.0.11
+2025-10-14 14:04:09,977 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module form 3.0.2
+2025-10-14 14:04:09,978 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module rest-client-app 3.0.3
+2025-10-14 14:04:09,979 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module rest-content-delivery 3.1.5
+2025-10-14 14:04:09,979 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module dam-app-jcr 4.0.11
+2025-10-14 14:04:09,979 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module magnolia-rest-jcr-delivery 3.1.5
+2025-10-14 14:04:09,979 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module mte 3.0.2
+2025-10-14 14:04:09,980 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module categorization 3.0.1
+2025-10-14 14:04:09,980 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module mtk2 3.0.2
+2025-10-14 14:04:09,980 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module categories-app 3.0.1
+2025-10-14 14:04:09,980 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-cs 2.0.0
+2025-10-14 14:04:09,980 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-de 2.0.0
+2025-10-14 14:04:09,980 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-es 2.0.0
+2025-10-14 14:04:09,981 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-fr 2.0.0
+2025-10-14 14:04:09,981 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-hr 2.0.0
+2025-10-14 14:04:09,981 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-it 2.0.0
+2025-10-14 14:04:09,981 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-ja 2.0.0
+2025-10-14 14:04:09,981 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-ko 2.0.0
+2025-10-14 14:04:09,981 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-nl 2.0.0
+2025-10-14 14:04:09,981 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-pl 2.0.0
+2025-10-14 14:04:09,981 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-zh_CN 2.0.0
+2025-10-14 14:04:09,982 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-zh_TW 2.0.0
+2025-10-14 14:04:09,982 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module webapp 6.3.16
+2025-10-14 14:04:10,783 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for module definitions
+2025-10-14 14:04:10,902 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered module 'periscope-core' from /periscope-core/config.yaml
+2025-10-14 14:04:11,058 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered module 'ui-framework-core' from /ui-framework-core/config.yaml
+2025-10-14 14:04:11,157 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered module 'templating' from /templating/config.yaml
+2025-10-14 14:04:11,201 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered module 'admincentral' from /admincentral/config.yaml
+2025-10-14 14:04:11,222 INFO  info.magnolia.dirwatch.DirectoryWatcherService    : Starting DirectoryWatcher
+2025-10-14 14:04:11,279 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/dam-app-core/decorations/admincentral/config.layout.groups.edit.apps.yaml] and will be added to [modules] registry
+2025-10-14 14:04:11,310 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/dam-app-core/decorations/admincentral/config.layout.groups.edit.apps.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:11,450 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/definitions-app/decorations/admincentral/config.yaml] and will be added to [modules] registry
+2025-10-14 14:04:11,473 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/definitions-app/decorations/admincentral/config.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:11,486 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/dam-app-core/decorations/admincentral/config.layout.groups.edit.apps.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:11,489 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/jcr-browser/decorations/admincentral/config.yaml] and will be added to [modules] registry
+2025-10-14 14:04:11,501 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/jcr-browser/decorations/admincentral/config.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:11,510 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/dam-app-core/decorations/admincentral/config.layout.groups.edit.apps.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:11,514 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/pages-app/decorations/admincentral/config.yaml] and will be added to [modules] registry
+2025-10-14 14:04:11,529 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/pages-app/decorations/admincentral/config.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:11,539 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/dam-app-core/decorations/admincentral/config.layout.groups.edit.apps.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:11,542 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/rest-services/decorations/cache/config.contentCaching.yaml] and will be added to [modules] registry
+2025-10-14 14:04:11,561 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/rest-services/decorations/cache/config.contentCaching.yaml] to definition provider [[module] definition [cache] with reference id: [cache] from module [cache] at [/modules/cache/config]]
+2025-10-14 14:04:11,578 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/tasks-app/decorations/admincentral/config.yaml] and will be added to [modules] registry
+2025-10-14 14:04:11,586 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/tasks-app/decorations/admincentral/config.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:11,599 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/definitions-app/decorations/admincentral/config.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:11,611 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/jcr-browser/decorations/admincentral/config.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:11,619 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/pages-app/decorations/admincentral/config.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:11,629 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/dam-app-core/decorations/admincentral/config.layout.groups.edit.apps.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:11,632 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module dam
+2025-10-14 14:04:11,632 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module publishing-core
+2025-10-14 14:04:11,639 INFO  info.magnolia.publishing.pool.ThreadPool          : Initialized publishing thread-pool with size: 10
+2025-10-14 14:04:11,639 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module rest-integration
+2025-10-14 14:04:11,732 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for rest-endpoint definitions
+2025-10-14 14:04:11,784 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered rest-endpoint 'delivery/pagenav_v1' from /spa-lm/restEndpoints/delivery/pagenav_v1.yaml
+2025-10-14 14:04:11,823 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered rest-endpoint 'delivery/pages_v1' from /spa-lm/restEndpoints/delivery/pages_v1.yaml
+2025-10-14 14:04:11,834 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered rest-endpoint 'health' from /rest-services/restEndpoints/health.yaml
+2025-10-14 14:04:11,848 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered rest-endpoint 'import' from /rest-services/restEndpoints/import.yaml
+2025-10-14 14:04:11,858 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered rest-endpoint 'status' from /rest-services/restEndpoints/status.yaml
+2025-10-14 14:04:11,868 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered rest-endpoint 'templateAnnotations/templateAnnotationEndpoint' from /spa-rendering/restEndpoints/templateAnnotations/templateAnnotationEndpoint.yaml
+2025-10-14 14:04:11,876 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered rest-endpoint 'templateDefinitions/templateDefinitionEndpoint' from /spa-rendering/restEndpoints/templateDefinitions/templateDefinitionEndpoint.yaml
+2025-10-14 14:04:11,910 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/site-spa-rendering/decorations/spa-rendering/restEndpoints/templateAnnotations/templateAnnotationEndpoint.yaml] and will be added to [restEndpoints] registry
+2025-10-14 14:04:11,915 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/site-spa-rendering/decorations/spa-rendering/restEndpoints/templateAnnotations/templateAnnotationEndpoint.yaml] to definition provider [[restEndpoint] definition [templateAnnotationEndpoint] with reference id: [templateAnnotations/templateAnnotationEndpoint] from module [spa-rendering] at [templateAnnotations/templateAnnotationEndpoint]]
+2025-10-14 14:04:11,916 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/spa-lm/decorations/spa-rendering/restEndpoints/templateAnnotations/templateAnnotationEndpoint.yaml] and will be added to [restEndpoints] registry
+2025-10-14 14:04:11,917 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/spa-lm/decorations/spa-rendering/restEndpoints/templateAnnotations/templateAnnotationEndpoint.yaml] to definition provider [[restEndpoint] definition [templateAnnotationEndpoint] with reference id: [templateAnnotations/templateAnnotationEndpoint] from module [spa-rendering] at [templateAnnotations/templateAnnotationEndpoint]]
+2025-10-14 14:04:11,920 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/site-spa-rendering/decorations/spa-rendering/restEndpoints/templateAnnotations/templateAnnotationEndpoint.yaml] to definition provider [[restEndpoint] definition [templateAnnotationEndpoint] with reference id: [templateAnnotations/templateAnnotationEndpoint] from module [spa-rendering] at [templateAnnotations/templateAnnotationEndpoint]]
+2025-10-14 14:04:11,956 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module config
+2025-10-14 14:04:11,959 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module cache
+2025-10-14 14:04:11,969 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module content-types
+2025-10-14 14:04:11,976 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for content-type definitions
+2025-10-14 14:04:12,007 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered content-type 'page' from /pages-app/contentTypes/page.yaml
+2025-10-14 14:04:12,010 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered content-type 'asset' from /dam-app-jcr/contentTypes/asset.yaml
+2025-10-14 14:04:12,014 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered content-type 'category' from /categorization/contentTypes/category.yaml
+2025-10-14 14:04:12,117 INFO  agnolia.types.datasource.jcr.JackrabbitInitializer: Adding permissions for workspace 'dam' to role 'asset-editor'.
+2025-10-14 14:04:12,178 INFO  agnolia.types.datasource.jcr.JackrabbitInitializer: Adding permissions for workspace 'website' to role 'page-editor'.
+2025-10-14 14:04:12,226 INFO  agnolia.types.datasource.jcr.JackrabbitInitializer: Adding permissions for workspace 'category' to role 'category-editor'.
+2025-10-14 14:04:12,274 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module password-manager-core
+2025-10-14 14:04:12,276 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module periscope-core
+2025-10-14 14:04:12,277 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for search-result-supplier definitions
+2025-10-14 14:04:12,303 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered search-result-supplier 'apps' from /admincentral/searchResultSuppliers/apps.yaml
+2025-10-14 14:04:12,315 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered search-result-supplier 'groups' from /security-app/searchResultSuppliers/groups.yaml
+2025-10-14 14:04:12,318 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered search-result-supplier 'roles' from /security-app/searchResultSuppliers/roles.yaml
+2025-10-14 14:04:12,322 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered search-result-supplier 'users' from /security-app/searchResultSuppliers/users.yaml
+2025-10-14 14:04:12,326 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered search-result-supplier 'configuration' from /ui-admincentral/searchResultSuppliers/configuration.yaml
+2025-10-14 14:04:12,331 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered search-result-supplier 'pages-app' from /pages-app/searchResultSuppliers/pages-app.yaml
+2025-10-14 14:04:12,335 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered search-result-supplier 'dam' from /dam-app-jcr/searchResultSuppliers/dam.yaml
+2025-10-14 14:04:12,337 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for operation definitions
+2025-10-14 14:04:12,360 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered operation 'appNavigation' from /admincentral/operations/appNavigation.yaml
+2025-10-14 14:04:12,365 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered operation 'contentNavigation' from /admincentral/operations/contentNavigation.yaml
+2025-10-14 14:04:12,379 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered operation 'externalNavigation' from /admincentral/operations/externalNavigation.yaml
+2025-10-14 14:04:12,384 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered operation 'internalNavigation' from /admincentral/operations/internalNavigation.yaml
+2025-10-14 14:04:12,388 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered operation 'nodeNavigation' from /admincentral/operations/nodeNavigation.yaml
+2025-10-14 14:04:12,389 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for query-sniffer definitions
+2025-10-14 14:04:12,420 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered query-sniffer 'findContent' from /admincentral/querySniffers/findContent.yaml
+2025-10-14 14:04:12,422 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered query-sniffer 'findNode' from /admincentral/querySniffers/findNode.yaml
+2025-10-14 14:04:12,426 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered query-sniffer 'openApp' from /admincentral/querySniffers/openApp.yaml
+2025-10-14 14:04:12,428 WARN  info.magnolia.config.registry.AbstractRegistry    : SearchResultSupplierDefinitionRegistry is already bound to configuration source info.magnolia.config.source.yaml.YamlConfigurationSource@42379675, combining info.magnolia.config.source.jcr.JcrConfigurationSource@7a434b31 with a CompositeConfigurationSource
+2025-10-14 14:04:12,429 WARN  info.magnolia.config.registry.AbstractRegistry    : OperationDefinitionRegistry is already bound to configuration source info.magnolia.config.source.yaml.YamlConfigurationSource@107dcabd, combining info.magnolia.config.source.jcr.JcrConfigurationSource@6f41def4 with a CompositeConfigurationSource
+2025-10-14 14:04:12,431 WARN  info.magnolia.config.registry.AbstractRegistry    : QuerySnifferDefinitionRegistry is already bound to configuration source info.magnolia.config.source.yaml.YamlConfigurationSource@5b4db241, combining info.magnolia.config.source.jcr.JcrConfigurationSource@18525bbf with a CompositeConfigurationSource
+2025-10-14 14:04:12,432 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module rendering
+2025-10-14 14:04:12,550 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for template definitions
+2025-10-14 14:04:12,565 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'spa-lm:components/list' from /spa-lm/templates/components/list.yaml
+2025-10-14 14:04:12,566 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'spa-lm:components/listItem' from /spa-lm/templates/components/listItem.yaml
+2025-10-14 14:04:12,569 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'spa-lm:components/text' from /spa-lm/templates/components/text.yaml
+2025-10-14 14:04:12,571 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'spa-lm:components/textImage' from /spa-lm/templates/components/textImage.yaml
+2025-10-14 14:04:12,602 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'spa-lm:pages/basic' from /spa-lm/templates/pages/basic.yaml
+2025-10-14 14:04:12,604 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'pages-app:deleted' from /pages-app/templates/deleted.yaml
+2025-10-14 14:04:12,609 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/html' from /mtk2/templates/components/html.yaml
+2025-10-14 14:04:12,613 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/image' from /mtk2/templates/components/image.yaml
+2025-10-14 14:04:12,616 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/link' from /mtk2/templates/components/link.yaml
+2025-10-14 14:04:12,619 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/linkList' from /mtk2/templates/components/linkList.yaml
+2025-10-14 14:04:12,622 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/pageIntro' from /mtk2/templates/components/pageIntro.yaml
+2025-10-14 14:04:12,626 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/teaser' from /mtk2/templates/components/teaser.yaml
+2025-10-14 14:04:12,630 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/textImage' from /mtk2/templates/components/textImage.yaml
+2025-10-14 14:04:12,633 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/video' from /mtk2/templates/components/video.yaml
+2025-10-14 14:04:12,679 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:pages/basic' from /mtk2/templates/pages/basic.yaml
+2025-10-14 14:04:12,681 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:pages/redirect' from /mtk2/templates/pages/redirect.yaml
+2025-10-14 14:04:13,061 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for renderer definitions
+2025-10-14 14:04:13,095 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered renderer 'spa' from /spa-rendering/renderers/spa.yaml
+2025-10-14 14:04:13,103 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered renderer 'site-spa' from /site-spa-rendering/renderers/site-spa.yaml
+2025-10-14 14:04:13,128 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module virtual-uri
+2025-10-14 14:04:13,147 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for virtual-uri-mapping definitions
+2025-10-14 14:04:13,194 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module imaging
+2025-10-14 14:04:13,278 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module javascript-models
+[To redirect Truffle log output to a file use one of the following options:
+* '--log.file=<path>' if the option is passed using a guest language launcher.
+* '-Dpolyglot.log.file=<path>' if the option is passed using the host Java launcher.
+* Configure logging using the polyglot embedding API.]
+[engine] WARNING: The polyglot context is using an implementation that does not support runtime compilation.
+The guest application code will therefore be executed in interpreted mode only.
+Execution only in interpreted mode will strongly impact the guest application performance.
+For more information on using GraalVM see https://www.graalvm.org/java/quickstart/.
+To disable this warning the '--engine.WarnInterpreterOnly=false' option or use the '-Dpolyglot.engine.WarnInterpreterOnly=false' system property.
+2025-10-14 14:04:13,733 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module ui-framework-jcr
+2025-10-14 14:04:13,795 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for field-type definitions
+2025-10-14 14:04:13,807 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'basicUpload' from /ui-framework/fieldTypes/basicUpload.yaml
+2025-10-14 14:04:13,810 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'checkbox' from /ui-framework/fieldTypes/checkbox.yaml
+2025-10-14 14:04:13,814 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'code' from /ui-framework/fieldTypes/code.yaml
+2025-10-14 14:04:13,816 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'composite' from /ui-framework/fieldTypes/composite.yaml
+2025-10-14 14:04:13,818 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'date' from /ui-framework/fieldTypes/date.yaml
+2025-10-14 14:04:13,822 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'hidden' from /ui-framework/fieldTypes/hidden.yaml
+2025-10-14 14:04:13,826 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'link' from /ui-framework/fieldTypes/link.yaml
+2025-10-14 14:04:13,830 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'linkFieldSelection' from /ui-framework/fieldTypes/linkFieldSelection.yaml
+2025-10-14 14:04:13,833 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'multiValue' from /ui-framework/fieldTypes/multiValue.yaml
+2025-10-14 14:04:13,837 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'nodeTypeSelect' from /ui-framework/fieldTypes/nodeTypeSelect.yaml
+2025-10-14 14:04:13,842 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'optionGroup' from /ui-framework/fieldTypes/optionGroup.yaml
+2025-10-14 14:04:13,845 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'password' from /ui-framework/fieldTypes/password.yaml
+2025-10-14 14:04:13,848 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'richText' from /ui-framework/fieldTypes/richText.yaml
+2025-10-14 14:04:13,850 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'select' from /ui-framework/fieldTypes/select.yaml
+2025-10-14 14:04:13,852 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'static' from /ui-framework/fieldTypes/static.yaml
+2025-10-14 14:04:13,855 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'switchable' from /ui-framework/fieldTypes/switchable.yaml
+2025-10-14 14:04:13,862 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'text' from /ui-framework/fieldTypes/text.yaml
+2025-10-14 14:04:13,865 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'twinColSelect' from /ui-framework/fieldTypes/twinColSelect.yaml
+2025-10-14 14:04:13,870 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'workbench' from /ui-framework/fieldTypes/workbench.yaml
+2025-10-14 14:04:13,875 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'timeZone' from /ui-admincentral/fieldTypes/timeZone.yaml
+2025-10-14 14:04:14,249 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for dialog definitions
+2025-10-14 14:04:14,337 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'spa-lm:components/list' from /spa-lm/dialogs/components/list.yaml
+2025-10-14 14:04:14,339 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'spa-lm:components/listItem' from /spa-lm/dialogs/components/listItem.yaml
+2025-10-14 14:04:14,361 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'spa-lm:components/text' from /spa-lm/dialogs/components/text.yaml
+2025-10-14 14:04:14,379 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'spa-lm:components/textImage' from /spa-lm/dialogs/components/textImage.yaml
+2025-10-14 14:04:14,381 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'spa-lm:pages/basic' from /spa-lm/dialogs/pages/basic.yaml
+2025-10-14 14:04:14,472 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-core:chooser' from /ui-framework-core/dialogs/chooser.yaml
+2025-10-14 14:04:14,521 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-core:move' from /ui-framework-core/dialogs/move.yaml
+2025-10-14 14:04:14,546 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-core:multiChooser' from /ui-framework-core/dialogs/multiChooser.yaml
+2025-10-14 14:04:14,574 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-jcr:chooser' from /ui-framework-jcr/dialogs/chooser.yaml
+2025-10-14 14:04:14,597 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-jcr:import' from /ui-framework-jcr/dialogs/import.yaml
+2025-10-14 14:04:14,602 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-jcr:move' from /ui-framework-jcr/dialogs/move.yaml
+2025-10-14 14:04:14,609 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-jcr:multiChooser' from /ui-framework-jcr/dialogs/multiChooser.yaml
+2025-10-14 14:04:14,628 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-jcr:rename' from /ui-framework-jcr/dialogs/rename.yaml
+2025-10-14 14:04:14,638 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-jcr:restoreVersion' from /ui-framework-jcr/dialogs/restoreVersion.yaml
+2025-10-14 14:04:14,648 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-jcr:versions' from /ui-framework-jcr/dialogs/versions.yaml
+2025-10-14 14:04:14,678 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'admincentral:editExternalUser' from /admincentral/dialogs/editExternalUser.yaml
+2025-10-14 14:04:14,719 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'admincentral:editUser' from /admincentral/dialogs/editUser.yaml
+2025-10-14 14:04:14,727 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'admincentral:setUserPassword' from /admincentral/dialogs/setUserPassword.yaml
+2025-10-14 14:04:14,745 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'admincentral:userMenu' from /admincentral/dialogs/userMenu.yaml
+2025-10-14 14:04:14,759 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'jcr-browser:addNode' from /jcr-browser/dialogs/addNode.yaml
+2025-10-14 14:04:14,781 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'jcr-browser:editProperty' from /jcr-browser/dialogs/editProperty.yaml
+2025-10-14 14:04:14,791 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'jcr-browser:rename' from /jcr-browser/dialogs/rename.yaml
+2025-10-14 14:04:14,803 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'resources-app:addFile' from /resources-app/dialogs/addFile.yaml
+2025-10-14 14:04:14,807 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'resources-app:addFolder' from /resources-app/dialogs/addFolder.yaml
+2025-10-14 14:04:14,843 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'resources-app:chooser' from /resources-app/dialogs/chooser.yaml
+2025-10-14 14:04:14,852 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'resources-app:upload' from /resources-app/dialogs/upload.yaml
+2025-10-14 14:04:14,856 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'resources-app:versions' from /resources-app/dialogs/versions.yaml
+2025-10-14 14:04:14,911 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'security-app:jcrGroup' from /security-app/dialogs/jcrGroup.yaml
+2025-10-14 14:04:14,989 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'security-app:jcrRole' from /security-app/dialogs/jcrRole.yaml
+2025-10-14 14:04:15,009 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'security-app:jcrUser' from /security-app/dialogs/jcrUser.yaml
+2025-10-14 14:04:15,013 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'security-app:move' from /security-app/dialogs/move.yaml
+2025-10-14 14:04:15,025 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'security-app:moveUser' from /security-app/dialogs/moveUser.yaml
+2025-10-14 14:04:15,033 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'security-app:rename' from /security-app/dialogs/rename.yaml
+2025-10-14 14:04:15,035 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:changePageTemplate' from /pages-app/dialogs/changePageTemplate.yaml
+2025-10-14 14:04:15,092 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:chooser' from /pages-app/dialogs/chooser.yaml
+2025-10-14 14:04:15,110 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:componentTemplate' from /pages-app/dialogs/componentTemplate.yaml
+2025-10-14 14:04:15,124 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:createNewComponentWithSelectedComponent' from /pages-app/dialogs/createNewComponentWithSelectedComponent.yaml
+2025-10-14 14:04:15,143 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:createPage' from /pages-app/dialogs/createPage.yaml
+2025-10-14 14:04:15,164 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:move' from /pages-app/dialogs/move.yaml
+2025-10-14 14:04:15,172 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:newComponent' from /pages-app/dialogs/newComponent.yaml
+2025-10-14 14:04:15,175 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:renamePage' from /pages-app/dialogs/renamePage.yaml
+2025-10-14 14:04:15,177 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:versions' from /pages-app/dialogs/versions.yaml
+2025-10-14 14:04:15,214 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-core:chooser' from /dam-app-core/dialogs/chooser.yaml
+2025-10-14 14:04:15,220 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-core:multiChooser' from /dam-app-core/dialogs/multiChooser.yaml
+2025-10-14 14:04:15,230 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-jcr:import' from /dam-app-jcr/dialogs/import.yaml
+2025-10-14 14:04:15,235 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-jcr:move' from /dam-app-jcr/dialogs/move.yaml
+2025-10-14 14:04:15,239 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-jcr:rename' from /dam-app-jcr/dialogs/rename.yaml
+2025-10-14 14:04:15,250 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-jcr:upload' from /dam-app-jcr/dialogs/upload.yaml
+2025-10-14 14:04:15,280 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-jcr:uploadAndEdit' from /dam-app-jcr/dialogs/uploadAndEdit.yaml
+2025-10-14 14:04:15,283 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-jcr:versions' from /dam-app-jcr/dialogs/versions.yaml
+2025-10-14 14:04:15,287 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mte:pages/pageProperties' from /mte/dialogs/pages/pageProperties.yaml
+2025-10-14 14:04:15,295 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:components/html' from /mtk2/dialogs/components/html.yaml
+2025-10-14 14:04:15,298 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:components/image' from /mtk2/dialogs/components/image.yaml
+2025-10-14 14:04:15,322 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:components/link' from /mtk2/dialogs/components/link.yaml
+2025-10-14 14:04:15,325 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:components/linkList' from /mtk2/dialogs/components/linkList.yaml
+2025-10-14 14:04:15,332 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:components/teaser' from /mtk2/dialogs/components/teaser.yaml
+2025-10-14 14:04:15,339 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:components/textImage' from /mtk2/dialogs/components/textImage.yaml
+2025-10-14 14:04:15,345 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:components/video' from /mtk2/dialogs/components/video.yaml
+2025-10-14 14:04:15,349 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:pages/basic' from /mtk2/dialogs/pages/basic.yaml
+2025-10-14 14:04:15,355 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:pages/redirect' from /mtk2/dialogs/pages/redirect.yaml
+2025-10-14 14:04:15,370 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/dam-app-jcr/decorations/dam-app-core/dialogs/chooser.yaml] and will be added to [dialogs] registry
+2025-10-14 14:04:15,400 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/dam-app-jcr/decorations/dam-app-core/dialogs/chooser.yaml] to definition provider [[dialog] definition [chooser] with reference id: [dam-app-core:chooser] from module [dam-app-core] at [chooser]]
+2025-10-14 14:04:15,851 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for app definitions
+2025-10-14 14:04:15,996 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'tasks-app' from /tasks-app/apps/tasks-app.yaml
+2025-10-14 14:04:16,146 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'configuration' from /admincentral/apps/configuration.yaml
+2025-10-14 14:04:16,225 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'notifications' from /admincentral/apps/notifications.yaml
+2025-10-14 14:04:16,328 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'definitions-app' from /definitions-app/apps/definitions-app.yaml
+2025-10-14 14:04:16,329 WARN  agnolia.config.source.yaml.YamlConfigurationSource: 0 major and 7 minor problems have been encountered
+2025-10-14 14:04:16,330 WARN  agnolia.config.source.yaml.YamlConfigurationSource: \nSeverity type:   MINOR \nTitle:           definitions-app/subApps/overview/workbench/filters/type: [Definition resolution] - Source data processing problem \nProblem details: Property [emptySelectionAllowed] not found in class [info.magnolia.ui.filteringapp.filter.field.FilterDropdownViewDefinition], property is not assigned
+2025-10-14 14:04:16,330 WARN  agnolia.config.source.yaml.YamlConfigurationSource: \nSeverity type:   MINOR \nTitle:           definitions-app/subApps/overview/workbench/filters/module: [Definition resolution] - Source data processing problem \nProblem details: Property [emptySelectionAllowed] not found in class [info.magnolia.ui.filteringapp.filter.field.FilterDropdownViewDefinition], property is not assigned
+2025-10-14 14:04:16,330 WARN  agnolia.config.source.yaml.YamlConfigurationSource: \nSeverity type:   MINOR \nTitle:           definitions-app/subApps/overview/workbench/filters/origin: [Definition resolution] - Source data processing problem \nProblem details: Property [emptySelectionAllowed] not found in class [info.magnolia.ui.filteringapp.filter.field.FilterDropdownViewDefinition], property is not assigned
+2025-10-14 14:04:16,330 WARN  agnolia.config.source.yaml.YamlConfigurationSource: \nSeverity type:   MINOR \nTitle:           definitions-app/subApps/overview/workbench/filters/severity: [Definition resolution] - Source data processing problem \nProblem details: Property [emptySelectionAllowed] not found in class [info.magnolia.ui.filteringapp.filter.field.FilterDropdownViewDefinition], property is not assigned
+2025-10-14 14:04:16,330 WARN  agnolia.config.source.yaml.YamlConfigurationSource: \nSeverity type:   MINOR \nTitle:           definitions-app/subApps/problems/workbench/filters/type: [Definition resolution] - Source data processing problem \nProblem details: Property [emptySelectionAllowed] not found in class [info.magnolia.ui.filteringapp.filter.field.FilterDropdownViewDefinition], property is not assigned
+2025-10-14 14:04:16,330 WARN  agnolia.config.source.yaml.YamlConfigurationSource: \nSeverity type:   MINOR \nTitle:           definitions-app/subApps/problems/workbench/filters/module: [Definition resolution] - Source data processing problem \nProblem details: Property [emptySelectionAllowed] not found in class [info.magnolia.ui.filteringapp.filter.field.FilterDropdownViewDefinition], property is not assigned
+2025-10-14 14:04:16,330 WARN  agnolia.config.source.yaml.YamlConfigurationSource: \nSeverity type:   MINOR \nTitle:           definitions-app/subApps/problems/workbench/filters/severity: [Definition resolution] - Source data processing problem \nProblem details: Property [emptySelectionAllowed] not found in class [info.magnolia.ui.filteringapp.filter.field.FilterDropdownViewDefinition], property is not assigned
+2025-10-14 14:04:16,454 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'jcr-browser-app' from /jcr-browser/apps/jcr-browser-app.yaml
+2025-10-14 14:04:16,560 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'resources' from /resources-app/apps/resources.yaml
+2025-10-14 14:04:16,682 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'security-app' from /security-app/apps/security-app.yaml
+2025-10-14 14:04:16,697 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'logTools' from /log-tools/apps/logTools.yaml
+2025-10-14 14:04:16,848 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'pages-app' from /pages-app/apps/pages-app.yaml
+2025-10-14 14:04:16,886 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'password-manager' from /password-manager-app/apps/password-manager.yaml
+2025-10-14 14:04:16,892 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'publishing' from /publishing-app/apps/publishing.yaml
+2025-10-14 14:04:16,896 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'dam' from /dam-app-core/apps/dam.yaml
+2025-10-14 14:04:16,915 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'categories-app' from /categories-app/apps/categories-app.yaml
+2025-10-14 14:04:16,927 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/dam-app-jcr/decorations/dam-assets-app/apps/dam.subApps.yaml] and will be added to [apps] registry
+2025-10-14 14:04:17,057 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/dam-app-jcr/decorations/dam-assets-app/apps/dam.subApps.yaml] to definition provider [[app] definition [dam] with reference id: [dam] from module [dam-app-core] at [dam]]
+2025-10-14 14:04:17,091 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module ui-mediaeditor
+2025-10-14 14:04:17,095 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for media-editor definitions
+2025-10-14 14:04:17,184 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered media-editor 'ui-mediaeditor:image' from /ui-mediaeditor/mediaEditors/image.yaml
+2025-10-14 14:04:17,199 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module rest-client
+2025-10-14 14:04:17,204 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for rest-client definitions
+2025-10-14 14:04:17,227 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module ui-framework
+2025-10-14 14:04:17,227 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module scheduler
+2025-10-14 14:04:17,320 INFO  info.magnolia.module.scheduler.SchedulerModule    : Job cleanTempFiles added [0 0 0/12 1/1 * ? *]. Will fire for the first time on Mi. Okt. 15 at 00:00:00 MESZ 2025
+2025-10-14 14:04:17,321 INFO  info.magnolia.module.scheduler.SchedulerModule    : Job configScan added [0 0 0 * * ?]. Will fire for the first time on Mi. Okt. 15 at 00:00:00 MESZ 2025
+2025-10-14 14:04:17,322 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module site
+2025-10-14 14:04:17,325 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for site definitions
+2025-10-14 14:04:17,388 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered site 'fallback' from /spa-lm/sites/fallback.yaml
+2025-10-14 14:04:17,404 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module magnolia-usage-metrics
+2025-10-14 14:04:17,404 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module site-themes
+2025-10-14 14:04:17,406 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for theme definitions
+2025-10-14 14:04:17,431 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module task-management
+2025-10-14 14:04:17,469 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module admincentral
+2025-10-14 14:04:17,520 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for message-view definitions
+2025-10-14 14:04:17,539 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered message-view 'admincentral:default' from /admincentral/messageViews/default.yaml
+2025-10-14 14:04:17,552 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module ui-admincentral
+2025-10-14 14:04:17,563 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module content-importer
+2025-10-14 14:04:17,563 INFO  fo.magnolia.content.observer.ContentImporterModule: Content bootstrap directory is not defined with property of 'magnolia.content.bootstrap.dir' in magnolia.properties file, therefore observation is not started.
+2025-10-14 14:04:17,564 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module mail
+2025-10-14 14:04:17,564 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module categorization
+2025-10-14 14:04:17,588 INFO  info.magnolia.commands.CommandsManager            : Catalog [default] registered: [info.magnolia.commands.MgnlCatalog: importZip, cleanTempFiles]
+2025-10-14 14:04:17,607 INFO  info.magnolia.commands.CommandsManager            : Catalog [cache] registered: [info.magnolia.commands.MgnlCatalog: flushNamedCache, flushByUUID, flushAll]
+2025-10-14 14:04:17,612 INFO  info.magnolia.commands.CommandsManager            : Adding new command [sendMail] to already registered catalog [default]...
+2025-10-14 14:04:17,625 INFO  info.magnolia.commands.CommandsManager            : Catalog [categorization] registered: [info.magnolia.commands.MgnlCatalog: generateCategories, removeCategories]
+2025-10-14 14:04:17,691 INFO  info.magnolia.commands.CommandsManager            : Adding new command [exportYaml] to already registered catalog [default]...
+2025-10-14 14:04:17,691 INFO  info.magnolia.commands.CommandsManager            : Adding new command [import] to already registered catalog [default]...
+2025-10-14 14:04:17,691 INFO  info.magnolia.commands.CommandsManager            : Adding new command [markAsDeleted] to already registered catalog [default]...
+2025-10-14 14:04:17,691 INFO  info.magnolia.commands.CommandsManager            : Adding new command [restorePreviousVersion] to already registered catalog [default]...
+2025-10-14 14:04:17,691 INFO  info.magnolia.commands.CommandsManager            : Adding new command [export] to already registered catalog [default]...
+2025-10-14 14:04:17,692 INFO  info.magnolia.commands.CommandsManager            : Adding new command [delete] to already registered catalog [default]...
+2025-10-14 14:04:17,698 INFO  info.magnolia.commands.CommandsManager            : Catalog [pages] registered: [info.magnolia.commands.MgnlCatalog: markAsDeleted]
+2025-10-14 14:04:17,704 INFO  info.magnolia.commands.CommandsManager            : Adding new command [configScan] to already registered catalog [default]...
+2025-10-14 14:04:17,712 INFO  info.magnolia.commands.CommandsManager            : Catalog [resources] registered: [info.magnolia.commands.MgnlCatalog: versionResources]
+2025-10-14 14:04:17,727 INFO  info.magnolia.commands.CommandsManager            : Adding new command [unpublish] to already registered catalog [default]...
+2025-10-14 14:04:17,727 INFO  info.magnolia.commands.CommandsManager            : Adding new command [publish] to already registered catalog [default]...
+2025-10-14 14:04:17,727 INFO  info.magnolia.commands.CommandsManager            : Adding new command [activate] to already registered catalog [default]...
+2025-10-14 14:04:17,727 INFO  info.magnolia.commands.CommandsManager            : Adding new command [deactivate] to already registered catalog [default]...
+2025-10-14 14:04:17,741 INFO  info.magnolia.commands.CommandsManager            : Catalog [versioned] registered: [info.magnolia.commands.MgnlCatalog: unpublish, publish, activate, deactivate]
+2025-10-14 14:04:18,147 INFO  info.magnolia.cms.i18n.DefaultMessagesManager     : Loading i18n configuration - /server/i18n/system
+2025-10-14 14:04:18,156 INFO  info.magnolia.cms.i18n.DefaultMessagesManager     : Registering event listener for i18n
+2025-10-14 14:04:18,159 INFO  info.magnolia.cms.beans.config.MIMEMapping        : Initializing MIMEMapping from /server/MIMEMapping
+2025-10-14 14:04:18,186 INFO  info.magnolia.cms.beans.config.MIMEMapping        : Registering event listener for MIMEMapping
+2025-10-14 14:04:18,187 INFO  info.magnolia.cms.beans.config.ConfigLoader       : Configuration loaded (took 33 seconds)
+2025-10-14 14:04:18,663 INFO  info.magnolia.cms.filters.FilterManagerImpl       : Initializing filters
+2025-10-14 14:04:18,663 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [context]
+2025-10-14 14:04:18,666 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [contentType]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [multipartRequest]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [unicodeNormalization]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [csrfTokenSecurity]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [csrfLogin]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [csrfAuthenticated]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [login]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [publishing]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [gzip]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [channel]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [siteMerge]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [trustedProxyHeaders]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [logout]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [securityCallback]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [csrfSecurity]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [cors]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [internal]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [project]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [ipSecurity]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [uriSecurity]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [range]
+2025-10-14 14:04:18,667 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [i18n]
+2025-10-14 14:04:18,668 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [cache]
+2025-10-14 14:04:18,668 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [virtualURI]
+2025-10-14 14:04:18,668 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [servlets]
+2025-10-14 14:04:18,668 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [Wrapper for DamDownloadServlet servlet]
+2025-10-14 14:04:18,670 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [Wrapper for RestDispatcherServlet servlet]
+2025-10-14 14:04:19,227 INFO  info.magnolia.rest.RestDispatcherServlet          : Endpoint delivery/pagenav_v1 is registered with base path: [context]/delivery/pagenav/v1
+2025-10-14 14:04:19,232 INFO  info.magnolia.rest.RestDispatcherServlet          : Endpoint preview/pagenav_v1 is registered with base path: [context]/preview/pagenav/v1
+2025-10-14 14:04:19,237 INFO  info.magnolia.rest.RestDispatcherServlet          : Endpoint templateAnnotations/templateAnnotationEndpoint is registered with base path: [context]/template-annotations/v1
+2025-10-14 14:04:19,244 INFO  info.magnolia.rest.RestDispatcherServlet          : Endpoint delivery/pages_v1 is registered with base path: [context]/delivery/pages/v1
+2025-10-14 14:04:19,248 INFO  info.magnolia.rest.RestDispatcherServlet          : Endpoint preview/pages_v1 is registered with base path: [context]/preview/pages/v1
+2025-10-14 14:04:19,252 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [Wrapper for ImagingServlet servlet]
+2025-10-14 14:04:19,253 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [Wrapper for ResourcesServlet servlet]
+2025-10-14 14:04:19,253 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [Wrapper for Admincentral servlet]
+2025-10-14 14:04:19,832 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [Wrapper for VaadinStatic servlet]
+2025-10-14 14:04:19,847 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [Wrapper for Admincentral-m5 servlet]
+2025-10-14 14:04:19,862 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [cms]
+2025-10-14 14:04:19,863 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [repositoryMapping]
+2025-10-14 14:04:19,863 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [contentSecurity]
+2025-10-14 14:04:19,863 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [aggregator]
+2025-10-14 14:04:19,863 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [modelExecution]
+2025-10-14 14:04:19,863 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [rendering]
+14-Oct-2025 14:04:19.869 INFORMATION [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor] has finished in [45.140] ms
+14-Oct-2025 14:04:19.869 INFORMATION [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploye Web-Applikations-Verzeichnis [/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaPublic]
+Initializing Log4J
+2025-10-14 14:04:27,676 INFO  info.magnolia.init.MagnoliaServletContextListener : Property sources loaded: [DefaultMagnoliaConfigurationProperties with sources: [SystemPropertySource][EnvironmentPropertySource][ServletContextPropertySource from WEB-INF/config/magnoliaPublic/magnolia.properties][ServletContextPropertySource from WEB-INF/config/magnoliaPublic/magnolia.properties][ServletContextPropertySource from WEB-INF/config/default/magnolia.properties][ModulePropertiesSource from modules [core, dam, dam-api, freemarker-support, periscope-api, spa-lm, speech-recognizer, categorization-support, ce-product-descriptor, imaging-support, publishing-core, resource-loader, rest-integration, ui-vaadin-common-widgetsets, config, i18n, publishing-receiver, publishing-sender, rest-services, cache, content-types, password-manager-core, periscope-core, rendering, ui-framework-core, virtual-uri, content-types-jcr, dam-jcr, ehcache3, imaging, javascript-models, spa-rendering, tasks-app, templating, ui-framework-jcr, ui-mediaeditor, pages-jcr-rest, resources, rest-client, ui-framework, magnolia-resources-templating, scheduler, site, dam-templating, magnolia-usage-metrics, mte-imaging, site-jcr, site-spa-rendering, site-themes, task-management, admincentral, about-app, cache-app, definitions-app, groovy, jcr-browser, messages-app, resources-app, security-app, ui-admincentral, content-importer, dam-imaging, jcr-tools, log-tools, mail, pages-app, password-manager-app, publishing-app, ui-contentapp, cache-browser-app, dam-app-core, form, rest-client-app, rest-content-delivery, dam-app-jcr, magnolia-rest-jcr-delivery, mte, categorization, mtk2, categories-app, lang-cs, lang-de, lang-es, lang-fr, lang-hr, lang-it, lang-ja, lang-ko, lang-nl, lang-pl, lang-zh_CN, lang-zh_TW, webapp]][InitPathsPropertySource]]
+2025-10-14 14:04:27,683 INFO  info.magnolia.cms.beans.config.ConfigLoader       : JAAS config file set by parent container or some other application
+2025-10-14 14:04:27,683 INFO  info.magnolia.cms.beans.config.ConfigLoader       : Config in use /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/config/jaas.config
+2025-10-14 14:04:27,683 INFO  info.magnolia.cms.beans.config.ConfigLoader       : Please make sure JAAS config has all necessary modules (refer config/jaas.config) configured
+---------------------------------------------
+MAGNOLIA LICENSE
+---------------------------------------------
+Version number : 6.3.16
+Core version   : 6.3.16
+Build          : 8. October 2025 (rev. fcdc369772000e81d58f9b3371683208c7017e75 of UNKNOWN)
+Edition        : Community Edition
+Provider       : Magnolia International Ltd. (info@magnolia-cms.com)
+2025-10-14 14:04:27,690 INFO  info.magnolia.cms.beans.config.ConfigLoader       : Initializing content repositories
+2025-10-14 14:04:27,690 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading JCR
+2025-10-14 14:04:27,696 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading JCR magnolia
+2025-10-14 14:04:27,722 INFO  info.magnolia.jackrabbit.ProviderImpl             : Loading repository at /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaPublic/repositories/magnolia (config file: /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaPublic/WEB-INF/config/repo-conf/jackrabbit-bundle-h2-search.xml) - cluster id: "<unset>"
+2025-10-14 14:04:29,645 INFO  info.magnolia.jackrabbit.ProviderImpl             : Registering prefix [mgnl] with URI https://www.magnolia-cms.com/jcr/mgnl
+2025-10-14 14:04:31,216 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace mgnlVersion (logical name magnolia-mgnlVersion).
+2025-10-14 14:04:31,218 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace default (logical name default).
+2025-10-14 14:04:31,222 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace mgnlSystem (logical name magnolia-mgnlSystem).
+2025-10-14 14:04:34,246 INFO  info.magnolia.context.LifeTimeJCRSessionUtil      : Will handle lifetime sessions because the system context is of type interface info.magnolia.context.ThreadDependentSystemContext
+2025-10-14 14:04:36,821 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: /server does not exist, will return a new instance of class info.magnolia.cms.beans.config.ServerConfiguration.
+2025-10-14 14:04:36,927 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: /server/auditLogging does not exist, will return a new instance of class info.magnolia.audit.AuditLoggingManager.
+2025-10-14 14:04:36,962 INFO  info.magnolia.health.JcrDataStoreHealthCheck      : registered health check agent for jcr datastore.
+2025-10-14 14:04:37,231 INFO  info.magnolia.module.webapp.WebappVersionHandler  : Content was not found in the repository, will bootstrap web-app.
+2025-10-14 14:04:37,236 INFO  info.magnolia.module.ui.ModuleManagerNullUI       : \n*********************************************************************************************************\n*                                                                                                       *\n* Magnolia needs module updates or installs, and the magnolia.update.auto property is set to true,      *\n* so they will be applied automatically now.                                                            *\n*                                                                                                       *\n*********************************************************************************************************
+2025-10-14 14:04:37,237 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace profiles (logical name profiles).
+2025-10-14 14:04:37,522 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace resources (logical name resources).
+2025-10-14 14:04:37,786 INFO  info.magnolia.jackrabbit.ProviderImpl             : Custom node types registered using /mgnl-nodetypes/magnolia-keystore-nodetypes.xml
+2025-10-14 14:04:37,843 INFO  info.magnolia.jackrabbit.ProviderImpl             : Registered nodetype mgnl:password on repository magnolia
+2025-10-14 14:04:37,843 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace keystore (logical name keystore).
+2025-10-14 14:04:38,106 INFO  info.magnolia.jackrabbit.ProviderImpl             : Custom node types registered using /mgnl-nodetypes/magnolia-dam-nodetypes.cnd
+2025-10-14 14:04:38,123 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace dam (logical name dam).
+2025-10-14 14:04:38,381 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace imaging (logical name imaging).
+2025-10-14 14:04:38,459 INFO  info.magnolia.jackrabbit.ProviderImpl             : Custom node types registered using /mgnl-nodetypes/tasks-nodetypes.xml
+2025-10-14 14:04:38,473 INFO  info.magnolia.jackrabbit.ProviderImpl             : Registered nodetype mgnl:task on repository magnolia
+2025-10-14 14:04:38,474 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace tasks (logical name tasks).
+2025-10-14 14:04:38,734 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace scripts (logical name scripts).
+2025-10-14 14:04:38,994 INFO  info.magnolia.jackrabbit.ProviderImpl             : Custom node types registered using /mgnl-nodetypes/magnolia-message-nodetypes.cnd
+2025-10-14 14:04:39,013 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace messages (logical name messages).
+2025-10-14 14:04:39,265 INFO  info.magnolia.jackrabbit.ProviderImpl             : Custom node types registered using /mgnl-nodetypes/magnolia-category-nodetypes.cnd
+2025-10-14 14:04:39,279 INFO  info.magnolia.repository.DefaultRepositoryManager : Loading workspace category (logical name category).
+2025-10-14 14:04:39,728 WARN  info.magnolia.module.InstallContextImpl           : [13/572 tasks - Magnolia Core Module (version 6.3.16)]> Please set the config:/server/defaultBaseUrl property to a full URL to be used when generating absolute URLs for external systems.
+2025-10-14 14:04:39,809 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.cms.security.SecuritySupport from node /server/security
+2025-10-14 14:04:41,364 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.cms.security.SecuritySupport from node /server/security
+2025-10-14 14:04:41,365 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/cache/config/compression/voters/contentType/allowed
+2025-10-14 14:04:41,365 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.cms.beans.config.ServerConfiguration from node /server
+2025-10-14 14:04:41,375 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.audit.AuditLoggingManager from node /server/auditLogging
+2025-10-14 14:04:41,383 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/cache/config/contentCaching/defaultPageCache/browserCachePolicy/policies/resources/voters/contentType/allowed
+2025-10-14 14:04:41,385 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/cache/config/contentCaching/defaultPageCache/browserCachePolicy/policies/dontCachePages/voters/contentType/allowed
+2025-10-14 14:04:41,571 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/rendering/renderers/freemarker/contextAttributes
+2025-10-14 14:04:41,644 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /server/filters/virtualURI
+2025-10-14 14:04:42,368 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.cms.beans.config.ServerConfiguration from node /server
+2025-10-14 14:04:42,571 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /server/filters/trustedProxyHeaders
+2025-10-14 14:04:43,371 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.cms.beans.config.ServerConfiguration from node /server
+2025-10-14 14:04:43,470 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /server/filters/uriSecurity/bypasses/login
+2025-10-14 14:04:43,491 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/ui-admincentral/commands/default/delete
+2025-10-14 14:04:43,500 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/ui-admincentral/config/appLauncherLayout
+2025-10-14 14:04:43,519 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /server/filters/securityCallback/clientCallbacks/form
+2025-10-14 14:04:43,546 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/ui-admincentral/messageViews/longRunning
+2025-10-14 14:04:44,093 INFO  info.magnolia.importexport.BootstrapUtil          : Deleted already existing node for bootstrapping: /modules/ui-admincentral/apps/configuration/subApps/browser/actions/saveItemProperty
+2025-10-14 14:04:44,373 INFO  fo.magnolia.objectfactory.ObservedComponentFactory: Re-loaded info.magnolia.cms.beans.config.ServerConfiguration from node /server
+2025-10-14 14:04:45,258 INFO  info.magnolia.importexport.Bootstrapper           : Trying to initialize repositories from: \n    /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaPublic/WEB-INF/bootstrap/public\n    /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaPublic/WEB-INF/bootstrap/common
+2025-10-14 14:04:45,262 INFO  info.magnolia.importexport.Bootstrapper           : Repository [imaging] has been initialized.
+2025-10-14 14:04:45,262 INFO  info.magnolia.importexport.Bootstrapper           : Repository [magnolia-mgnlSystem] has been initialized.
+2025-10-14 14:04:45,263 INFO  info.magnolia.importexport.Bootstrapper           : Trying to import content from 1 files into repository [website]
+2025-10-14 14:04:45,266 INFO  info.magnolia.importexport.Bootstrapper           : Repository [website] has been initialized.
+2025-10-14 14:04:45,267 INFO  info.magnolia.importexport.Bootstrapper           : Repository [category] has been initialized.
+2025-10-14 14:04:45,267 INFO  info.magnolia.importexport.Bootstrapper           : Repository [users] has been initialized.
+2025-10-14 14:04:45,268 INFO  info.magnolia.importexport.Bootstrapper           : Repository [resources] has been initialized.
+2025-10-14 14:04:45,268 INFO  info.magnolia.importexport.Bootstrapper           : Repository [config] has been initialized.
+2025-10-14 14:04:45,268 INFO  info.magnolia.importexport.Bootstrapper           : Trying to import content from 1 files into repository [dam]
+2025-10-14 14:04:45,283 INFO  info.magnolia.importexport.Bootstrapper           : Repository [dam] has been initialized.
+2025-10-14 14:04:45,283 INFO  info.magnolia.importexport.Bootstrapper           : Repository [userroles] has been initialized.
+2025-10-14 14:04:45,284 INFO  info.magnolia.importexport.Bootstrapper           : Repository [scripts] has been initialized.
+2025-10-14 14:04:45,284 INFO  info.magnolia.importexport.Bootstrapper           : Repository [messages] has been initialized.
+2025-10-14 14:04:45,284 INFO  info.magnolia.importexport.Bootstrapper           : Repository [tasks] has been initialized.
+2025-10-14 14:04:45,285 INFO  info.magnolia.importexport.Bootstrapper           : Repository [keystore] has been initialized.
+2025-10-14 14:04:45,285 INFO  info.magnolia.importexport.Bootstrapper           : Repository [magnolia-mgnlVersion] has been initialized.
+2025-10-14 14:04:45,285 INFO  info.magnolia.importexport.Bootstrapper           : Repository [default] has been initialized.
+2025-10-14 14:04:45,286 INFO  info.magnolia.importexport.Bootstrapper           : Repository [profiles] has been initialized.
+2025-10-14 14:04:45,286 INFO  info.magnolia.importexport.Bootstrapper           : Repository [usergroups] has been initialized.
+2025-10-14 14:04:45,537 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module core 6.3.16
+2025-10-14 14:04:45,539 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module dam 4.0.11
+2025-10-14 14:04:45,540 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module dam-api 4.0.11
+2025-10-14 14:04:45,540 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module freemarker-support 6.3.16
+2025-10-14 14:04:45,540 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module periscope-api 2.0.1
+2025-10-14 14:04:45,540 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module spa-lm 1.0.0
+2025-10-14 14:04:45,541 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module speech-recognizer 2.0.1
+2025-10-14 14:04:45,541 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module categorization-support 3.0.1
+2025-10-14 14:04:45,541 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ce-product-descriptor 6.3.16
+2025-10-14 14:04:45,541 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module imaging-support 4.0.4
+2025-10-14 14:04:45,542 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module publishing-core 2.0.4
+2025-10-14 14:04:45,543 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module resource-loader 6.3.16
+2025-10-14 14:04:45,544 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module rest-integration 3.1.5
+2025-10-14 14:04:45,546 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ui-vaadin-common-widgetsets 6.3.16
+2025-10-14 14:04:45,547 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module config 6.3.16
+2025-10-14 14:04:45,547 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module i18n 6.3.16
+2025-10-14 14:04:45,548 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module publishing-receiver 2.0.4
+2025-10-14 14:04:45,548 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module publishing-sender 2.0.4
+2025-10-14 14:04:45,549 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module rest-services 3.1.5
+2025-10-14 14:04:45,549 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module cache 6.0.5
+2025-10-14 14:04:45,553 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module content-types 2.0.1
+2025-10-14 14:04:45,554 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module password-manager-core 2.0.0
+2025-10-14 14:04:45,555 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module periscope-core 2.0.1
+2025-10-14 14:04:45,558 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module rendering 6.3.16
+2025-10-14 14:04:45,559 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ui-framework-core 6.3.16
+2025-10-14 14:04:45,559 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module virtual-uri 6.3.16
+2025-10-14 14:04:45,560 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module content-types-jcr 2.0.1
+2025-10-14 14:04:45,560 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module dam-jcr 4.0.11
+2025-10-14 14:04:45,560 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ehcache3 6.0.5
+2025-10-14 14:04:45,561 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module imaging 4.0.4
+2025-10-14 14:04:45,561 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module javascript-models 3.0.0
+2025-10-14 14:04:45,563 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module spa-rendering 6.3.8
+2025-10-14 14:04:45,563 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module tasks-app 6.3.2
+2025-10-14 14:04:45,563 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module templating 6.3.16
+2025-10-14 14:04:45,564 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ui-framework-jcr 6.3.16
+2025-10-14 14:04:45,567 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ui-mediaeditor 6.3.16
+2025-10-14 14:04:45,567 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module pages-jcr-rest 6.3.8
+2025-10-14 14:04:45,568 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module resources 4.0.4
+2025-10-14 14:04:45,569 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module rest-client 3.0.3
+2025-10-14 14:04:45,571 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ui-framework 6.3.16
+2025-10-14 14:04:45,571 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module magnolia-resources-templating 4.0.4
+2025-10-14 14:04:45,571 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module scheduler 3.0.0
+2025-10-14 14:04:45,574 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module site 2.0.2
+2025-10-14 14:04:45,575 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module dam-templating 4.0.11
+2025-10-14 14:04:45,575 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module magnolia-usage-metrics 2.1.0
+2025-10-14 14:04:45,576 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module mte-imaging 3.0.2
+2025-10-14 14:04:45,576 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module site-jcr 2.0.2
+2025-10-14 14:04:45,577 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module site-spa-rendering 6.3.8
+2025-10-14 14:04:45,577 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module site-themes 2.0.1
+2025-10-14 14:04:45,578 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module task-management 2.0.2
+2025-10-14 14:04:45,580 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module admincentral 6.3.7
+2025-10-14 14:04:45,588 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module about-app 6.3.1
+2025-10-14 14:04:45,588 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module cache-app 6.0.5
+2025-10-14 14:04:45,589 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module definitions-app 3.0.5
+2025-10-14 14:04:45,589 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module groovy 4.0.0
+2025-10-14 14:04:45,589 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module jcr-browser 6.3.16
+2025-10-14 14:04:45,590 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module messages-app 6.3.0
+2025-10-14 14:04:45,590 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module resources-app 4.0.4
+2025-10-14 14:04:45,590 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module security-app 7.0.3
+2025-10-14 14:04:45,590 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ui-admincentral 6.3.0
+2025-10-14 14:04:45,592 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module content-importer 2.0.0
+2025-10-14 14:04:45,593 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module dam-imaging 4.0.11
+2025-10-14 14:04:45,594 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module jcr-tools 2.0.0
+2025-10-14 14:04:45,594 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module log-tools 2.0.0
+2025-10-14 14:04:45,595 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module mail 6.0.0
+2025-10-14 14:04:45,600 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module pages-app 6.3.8
+2025-10-14 14:04:45,601 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module password-manager-app 2.0.0
+2025-10-14 14:04:45,601 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module publishing-app 2.0.4
+2025-10-14 14:04:45,601 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module ui-contentapp 6.3.16
+2025-10-14 14:04:45,602 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module cache-browser-app 6.0.5
+2025-10-14 14:04:45,603 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module dam-app-core 4.0.11
+2025-10-14 14:04:45,603 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module form 3.0.2
+2025-10-14 14:04:45,604 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module rest-client-app 3.0.3
+2025-10-14 14:04:45,604 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module rest-content-delivery 3.1.5
+2025-10-14 14:04:45,604 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module dam-app-jcr 4.0.11
+2025-10-14 14:04:45,605 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module magnolia-rest-jcr-delivery 3.1.5
+2025-10-14 14:04:45,605 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module mte 3.0.2
+2025-10-14 14:04:45,605 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module categorization 3.0.1
+2025-10-14 14:04:45,605 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module mtk2 3.0.2
+2025-10-14 14:04:45,605 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module categories-app 3.0.1
+2025-10-14 14:04:45,605 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-cs 2.0.0
+2025-10-14 14:04:45,605 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-de 2.0.0
+2025-10-14 14:04:45,605 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-es 2.0.0
+2025-10-14 14:04:45,606 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-fr 2.0.0
+2025-10-14 14:04:45,606 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-hr 2.0.0
+2025-10-14 14:04:45,606 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-it 2.0.0
+2025-10-14 14:04:45,606 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-ja 2.0.0
+2025-10-14 14:04:45,606 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-ko 2.0.0
+2025-10-14 14:04:45,606 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-nl 2.0.0
+2025-10-14 14:04:45,606 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-pl 2.0.0
+2025-10-14 14:04:45,606 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-zh_CN 2.0.0
+2025-10-14 14:04:45,607 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module lang-zh_TW 2.0.0
+2025-10-14 14:04:45,607 INFO  info.magnolia.module.ModuleManagerImpl            : Initializing module webapp 6.3.16
+2025-10-14 14:04:46,264 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for module definitions
+2025-10-14 14:04:46,372 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered module 'periscope-core' from /periscope-core/config.yaml
+2025-10-14 14:04:46,489 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered module 'ui-framework-core' from /ui-framework-core/config.yaml
+2025-10-14 14:04:46,559 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered module 'templating' from /templating/config.yaml
+2025-10-14 14:04:46,588 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered module 'admincentral' from /admincentral/config.yaml
+2025-10-14 14:04:46,599 INFO  info.magnolia.dirwatch.DirectoryWatcherService    : Starting DirectoryWatcher
+2025-10-14 14:04:46,628 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/dam-app-core/decorations/admincentral/config.layout.groups.edit.apps.yaml] and will be added to [modules] registry
+2025-10-14 14:04:46,647 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/dam-app-core/decorations/admincentral/config.layout.groups.edit.apps.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:46,751 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/definitions-app/decorations/admincentral/config.yaml] and will be added to [modules] registry
+2025-10-14 14:04:46,769 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/definitions-app/decorations/admincentral/config.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:46,779 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/dam-app-core/decorations/admincentral/config.layout.groups.edit.apps.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:46,781 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/jcr-browser/decorations/admincentral/config.yaml] and will be added to [modules] registry
+2025-10-14 14:04:46,794 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/jcr-browser/decorations/admincentral/config.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:46,805 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/dam-app-core/decorations/admincentral/config.layout.groups.edit.apps.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:46,808 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/pages-app/decorations/admincentral/config.yaml] and will be added to [modules] registry
+2025-10-14 14:04:46,817 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/pages-app/decorations/admincentral/config.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:46,827 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/dam-app-core/decorations/admincentral/config.layout.groups.edit.apps.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:46,828 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/rest-services/decorations/cache/config.contentCaching.yaml] and will be added to [modules] registry
+2025-10-14 14:04:46,842 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/rest-services/decorations/cache/config.contentCaching.yaml] to definition provider [[module] definition [cache] with reference id: [cache] from module [cache] at [/modules/cache/config]]
+2025-10-14 14:04:46,854 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/tasks-app/decorations/admincentral/config.yaml] and will be added to [modules] registry
+2025-10-14 14:04:46,863 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/tasks-app/decorations/admincentral/config.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:46,870 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/definitions-app/decorations/admincentral/config.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:46,877 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/jcr-browser/decorations/admincentral/config.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:46,885 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/pages-app/decorations/admincentral/config.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:46,892 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/dam-app-core/decorations/admincentral/config.layout.groups.edit.apps.yaml] to definition provider [[module] definition [admincentral] with reference id: [admincentral] from module [admincentral] at [admincentral/config]]
+2025-10-14 14:04:46,894 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module dam
+2025-10-14 14:04:46,894 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module publishing-core
+2025-10-14 14:04:46,898 INFO  info.magnolia.publishing.pool.ThreadPool          : Initialized publishing thread-pool with size: 10
+2025-10-14 14:04:46,898 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module rest-integration
+2025-10-14 14:04:46,945 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for rest-endpoint definitions
+2025-10-14 14:04:46,968 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered rest-endpoint 'delivery/pagenav_v1' from /spa-lm/restEndpoints/delivery/pagenav_v1.yaml
+2025-10-14 14:04:46,989 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered rest-endpoint 'delivery/pages_v1' from /spa-lm/restEndpoints/delivery/pages_v1.yaml
+2025-10-14 14:04:46,995 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered rest-endpoint 'health' from /rest-services/restEndpoints/health.yaml
+2025-10-14 14:04:47,003 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered rest-endpoint 'import' from /rest-services/restEndpoints/import.yaml
+2025-10-14 14:04:47,010 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered rest-endpoint 'status' from /rest-services/restEndpoints/status.yaml
+2025-10-14 14:04:47,016 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered rest-endpoint 'templateAnnotations/templateAnnotationEndpoint' from /spa-rendering/restEndpoints/templateAnnotations/templateAnnotationEndpoint.yaml
+2025-10-14 14:04:47,021 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered rest-endpoint 'templateDefinitions/templateDefinitionEndpoint' from /spa-rendering/restEndpoints/templateDefinitions/templateDefinitionEndpoint.yaml
+2025-10-14 14:04:47,046 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/site-spa-rendering/decorations/spa-rendering/restEndpoints/templateAnnotations/templateAnnotationEndpoint.yaml] and will be added to [restEndpoints] registry
+2025-10-14 14:04:47,050 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/site-spa-rendering/decorations/spa-rendering/restEndpoints/templateAnnotations/templateAnnotationEndpoint.yaml] to definition provider [[restEndpoint] definition [templateAnnotationEndpoint] with reference id: [templateAnnotations/templateAnnotationEndpoint] from module [spa-rendering] at [templateAnnotations/templateAnnotationEndpoint]]
+2025-10-14 14:04:47,051 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/spa-lm/decorations/spa-rendering/restEndpoints/templateAnnotations/templateAnnotationEndpoint.yaml] and will be added to [restEndpoints] registry
+2025-10-14 14:04:47,052 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/spa-lm/decorations/spa-rendering/restEndpoints/templateAnnotations/templateAnnotationEndpoint.yaml] to definition provider [[restEndpoint] definition [templateAnnotationEndpoint] with reference id: [templateAnnotations/templateAnnotationEndpoint] from module [spa-rendering] at [templateAnnotations/templateAnnotationEndpoint]]
+2025-10-14 14:04:47,054 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/site-spa-rendering/decorations/spa-rendering/restEndpoints/templateAnnotations/templateAnnotationEndpoint.yaml] to definition provider [[restEndpoint] definition [templateAnnotationEndpoint] with reference id: [templateAnnotations/templateAnnotationEndpoint] from module [spa-rendering] at [templateAnnotations/templateAnnotationEndpoint]]
+2025-10-14 14:04:47,087 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module config
+2025-10-14 14:04:47,089 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module cache
+2025-10-14 14:04:47,096 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module content-types
+2025-10-14 14:04:47,100 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for content-type definitions
+2025-10-14 14:04:47,125 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered content-type 'page' from /pages-app/contentTypes/page.yaml
+2025-10-14 14:04:47,127 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered content-type 'asset' from /dam-app-jcr/contentTypes/asset.yaml
+2025-10-14 14:04:47,129 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered content-type 'category' from /categorization/contentTypes/category.yaml
+2025-10-14 14:04:47,226 INFO  agnolia.types.datasource.jcr.JackrabbitInitializer: Adding permissions for workspace 'category' to role 'category-editor'.
+2025-10-14 14:04:47,270 INFO  agnolia.types.datasource.jcr.JackrabbitInitializer: Adding permissions for workspace 'website' to role 'page-editor'.
+2025-10-14 14:04:47,313 INFO  agnolia.types.datasource.jcr.JackrabbitInitializer: Adding permissions for workspace 'dam' to role 'asset-editor'.
+2025-10-14 14:04:47,361 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module password-manager-core
+2025-10-14 14:04:47,364 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module periscope-core
+2025-10-14 14:04:47,364 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for search-result-supplier definitions
+2025-10-14 14:04:47,385 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered search-result-supplier 'apps' from /admincentral/searchResultSuppliers/apps.yaml
+2025-10-14 14:04:47,395 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered search-result-supplier 'groups' from /security-app/searchResultSuppliers/groups.yaml
+2025-10-14 14:04:47,397 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered search-result-supplier 'roles' from /security-app/searchResultSuppliers/roles.yaml
+2025-10-14 14:04:47,400 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered search-result-supplier 'users' from /security-app/searchResultSuppliers/users.yaml
+2025-10-14 14:04:47,402 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered search-result-supplier 'configuration' from /ui-admincentral/searchResultSuppliers/configuration.yaml
+2025-10-14 14:04:47,406 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered search-result-supplier 'pages-app' from /pages-app/searchResultSuppliers/pages-app.yaml
+2025-10-14 14:04:47,409 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered search-result-supplier 'dam' from /dam-app-jcr/searchResultSuppliers/dam.yaml
+2025-10-14 14:04:47,410 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for operation definitions
+2025-10-14 14:04:47,432 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered operation 'appNavigation' from /admincentral/operations/appNavigation.yaml
+2025-10-14 14:04:47,436 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered operation 'contentNavigation' from /admincentral/operations/contentNavigation.yaml
+2025-10-14 14:04:47,454 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered operation 'externalNavigation' from /admincentral/operations/externalNavigation.yaml
+2025-10-14 14:04:47,458 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered operation 'internalNavigation' from /admincentral/operations/internalNavigation.yaml
+2025-10-14 14:04:47,461 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered operation 'nodeNavigation' from /admincentral/operations/nodeNavigation.yaml
+2025-10-14 14:04:47,462 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for query-sniffer definitions
+2025-10-14 14:04:47,485 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered query-sniffer 'findContent' from /admincentral/querySniffers/findContent.yaml
+2025-10-14 14:04:47,488 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered query-sniffer 'findNode' from /admincentral/querySniffers/findNode.yaml
+2025-10-14 14:04:47,490 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered query-sniffer 'openApp' from /admincentral/querySniffers/openApp.yaml
+2025-10-14 14:04:47,492 WARN  info.magnolia.config.registry.AbstractRegistry    : SearchResultSupplierDefinitionRegistry is already bound to configuration source info.magnolia.config.source.yaml.YamlConfigurationSource@1550bd25, combining info.magnolia.config.source.jcr.JcrConfigurationSource@264c962e with a CompositeConfigurationSource
+2025-10-14 14:04:47,494 WARN  info.magnolia.config.registry.AbstractRegistry    : OperationDefinitionRegistry is already bound to configuration source info.magnolia.config.source.yaml.YamlConfigurationSource@2b304ee5, combining info.magnolia.config.source.jcr.JcrConfigurationSource@610352da with a CompositeConfigurationSource
+2025-10-14 14:04:47,496 WARN  info.magnolia.config.registry.AbstractRegistry    : QuerySnifferDefinitionRegistry is already bound to configuration source info.magnolia.config.source.yaml.YamlConfigurationSource@6a6f4efd, combining info.magnolia.config.source.jcr.JcrConfigurationSource@59154dae with a CompositeConfigurationSource
+2025-10-14 14:04:47,497 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module rendering
+2025-10-14 14:04:47,600 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for template definitions
+2025-10-14 14:04:47,615 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'spa-lm:components/list' from /spa-lm/templates/components/list.yaml
+2025-10-14 14:04:47,617 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'spa-lm:components/listItem' from /spa-lm/templates/components/listItem.yaml
+2025-10-14 14:04:47,619 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'spa-lm:components/text' from /spa-lm/templates/components/text.yaml
+2025-10-14 14:04:47,621 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'spa-lm:components/textImage' from /spa-lm/templates/components/textImage.yaml
+2025-10-14 14:04:47,647 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'spa-lm:pages/basic' from /spa-lm/templates/pages/basic.yaml
+2025-10-14 14:04:47,649 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'pages-app:deleted' from /pages-app/templates/deleted.yaml
+2025-10-14 14:04:47,653 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/html' from /mtk2/templates/components/html.yaml
+2025-10-14 14:04:47,655 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/image' from /mtk2/templates/components/image.yaml
+2025-10-14 14:04:47,657 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/link' from /mtk2/templates/components/link.yaml
+2025-10-14 14:04:47,660 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/linkList' from /mtk2/templates/components/linkList.yaml
+2025-10-14 14:04:47,674 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/pageIntro' from /mtk2/templates/components/pageIntro.yaml
+2025-10-14 14:04:47,676 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/teaser' from /mtk2/templates/components/teaser.yaml
+2025-10-14 14:04:47,677 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/textImage' from /mtk2/templates/components/textImage.yaml
+2025-10-14 14:04:47,679 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:components/video' from /mtk2/templates/components/video.yaml
+2025-10-14 14:04:47,728 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:pages/basic' from /mtk2/templates/pages/basic.yaml
+2025-10-14 14:04:47,732 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered template 'mtk2:pages/redirect' from /mtk2/templates/pages/redirect.yaml
+2025-10-14 14:04:48,096 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for renderer definitions
+2025-10-14 14:04:48,121 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered renderer 'spa' from /spa-rendering/renderers/spa.yaml
+2025-10-14 14:04:48,128 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered renderer 'site-spa' from /site-spa-rendering/renderers/site-spa.yaml
+2025-10-14 14:04:48,140 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module virtual-uri
+2025-10-14 14:04:48,148 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for virtual-uri-mapping definitions
+2025-10-14 14:04:48,176 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module imaging
+2025-10-14 14:04:48,217 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module javascript-models
+[To redirect Truffle log output to a file use one of the following options:
+* '--log.file=<path>' if the option is passed using a guest language launcher.
+* '-Dpolyglot.log.file=<path>' if the option is passed using the host Java launcher.
+* Configure logging using the polyglot embedding API.]
+[engine] WARNING: The polyglot context is using an implementation that does not support runtime compilation.
+The guest application code will therefore be executed in interpreted mode only.
+Execution only in interpreted mode will strongly impact the guest application performance.
+For more information on using GraalVM see https://www.graalvm.org/java/quickstart/.
+To disable this warning the '--engine.WarnInterpreterOnly=false' option or use the '-Dpolyglot.engine.WarnInterpreterOnly=false' system property.
+2025-10-14 14:04:48,554 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module ui-framework-jcr
+2025-10-14 14:04:48,602 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for field-type definitions
+2025-10-14 14:04:48,619 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'basicUpload' from /ui-framework/fieldTypes/basicUpload.yaml
+2025-10-14 14:04:48,622 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'checkbox' from /ui-framework/fieldTypes/checkbox.yaml
+2025-10-14 14:04:48,627 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'code' from /ui-framework/fieldTypes/code.yaml
+2025-10-14 14:04:48,629 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'composite' from /ui-framework/fieldTypes/composite.yaml
+2025-10-14 14:04:48,632 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'date' from /ui-framework/fieldTypes/date.yaml
+2025-10-14 14:04:48,635 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'hidden' from /ui-framework/fieldTypes/hidden.yaml
+2025-10-14 14:04:48,639 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'link' from /ui-framework/fieldTypes/link.yaml
+2025-10-14 14:04:48,642 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'linkFieldSelection' from /ui-framework/fieldTypes/linkFieldSelection.yaml
+2025-10-14 14:04:48,645 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'multiValue' from /ui-framework/fieldTypes/multiValue.yaml
+2025-10-14 14:04:48,648 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'nodeTypeSelect' from /ui-framework/fieldTypes/nodeTypeSelect.yaml
+2025-10-14 14:04:48,652 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'optionGroup' from /ui-framework/fieldTypes/optionGroup.yaml
+2025-10-14 14:04:48,655 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'password' from /ui-framework/fieldTypes/password.yaml
+2025-10-14 14:04:48,658 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'richText' from /ui-framework/fieldTypes/richText.yaml
+2025-10-14 14:04:48,660 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'select' from /ui-framework/fieldTypes/select.yaml
+2025-10-14 14:04:48,662 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'static' from /ui-framework/fieldTypes/static.yaml
+2025-10-14 14:04:48,664 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'switchable' from /ui-framework/fieldTypes/switchable.yaml
+2025-10-14 14:04:48,668 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'text' from /ui-framework/fieldTypes/text.yaml
+2025-10-14 14:04:48,670 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'twinColSelect' from /ui-framework/fieldTypes/twinColSelect.yaml
+2025-10-14 14:04:48,673 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'workbench' from /ui-framework/fieldTypes/workbench.yaml
+2025-10-14 14:04:48,677 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered field-type 'timeZone' from /ui-admincentral/fieldTypes/timeZone.yaml
+2025-10-14 14:04:48,989 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for dialog definitions
+2025-10-14 14:04:49,067 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'spa-lm:components/list' from /spa-lm/dialogs/components/list.yaml
+2025-10-14 14:04:49,069 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'spa-lm:components/listItem' from /spa-lm/dialogs/components/listItem.yaml
+2025-10-14 14:04:49,086 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'spa-lm:components/text' from /spa-lm/dialogs/components/text.yaml
+2025-10-14 14:04:49,102 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'spa-lm:components/textImage' from /spa-lm/dialogs/components/textImage.yaml
+2025-10-14 14:04:49,104 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'spa-lm:pages/basic' from /spa-lm/dialogs/pages/basic.yaml
+2025-10-14 14:04:49,187 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-core:chooser' from /ui-framework-core/dialogs/chooser.yaml
+2025-10-14 14:04:49,229 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-core:move' from /ui-framework-core/dialogs/move.yaml
+2025-10-14 14:04:49,252 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-core:multiChooser' from /ui-framework-core/dialogs/multiChooser.yaml
+2025-10-14 14:04:49,277 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-jcr:chooser' from /ui-framework-jcr/dialogs/chooser.yaml
+2025-10-14 14:04:49,295 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-jcr:import' from /ui-framework-jcr/dialogs/import.yaml
+2025-10-14 14:04:49,300 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-jcr:move' from /ui-framework-jcr/dialogs/move.yaml
+2025-10-14 14:04:49,306 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-jcr:multiChooser' from /ui-framework-jcr/dialogs/multiChooser.yaml
+2025-10-14 14:04:49,320 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-jcr:rename' from /ui-framework-jcr/dialogs/rename.yaml
+2025-10-14 14:04:49,328 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-jcr:restoreVersion' from /ui-framework-jcr/dialogs/restoreVersion.yaml
+2025-10-14 14:04:49,338 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'ui-framework-jcr:versions' from /ui-framework-jcr/dialogs/versions.yaml
+2025-10-14 14:04:49,388 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'admincentral:editExternalUser' from /admincentral/dialogs/editExternalUser.yaml
+2025-10-14 14:04:49,435 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'admincentral:editUser' from /admincentral/dialogs/editUser.yaml
+2025-10-14 14:04:49,443 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'admincentral:setUserPassword' from /admincentral/dialogs/setUserPassword.yaml
+2025-10-14 14:04:49,465 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'admincentral:userMenu' from /admincentral/dialogs/userMenu.yaml
+2025-10-14 14:04:49,478 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'jcr-browser:addNode' from /jcr-browser/dialogs/addNode.yaml
+2025-10-14 14:04:49,503 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'jcr-browser:editProperty' from /jcr-browser/dialogs/editProperty.yaml
+2025-10-14 14:04:49,516 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'jcr-browser:rename' from /jcr-browser/dialogs/rename.yaml
+2025-10-14 14:04:49,530 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'resources-app:addFile' from /resources-app/dialogs/addFile.yaml
+2025-10-14 14:04:49,534 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'resources-app:addFolder' from /resources-app/dialogs/addFolder.yaml
+2025-10-14 14:04:49,584 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'resources-app:chooser' from /resources-app/dialogs/chooser.yaml
+2025-10-14 14:04:49,594 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'resources-app:upload' from /resources-app/dialogs/upload.yaml
+2025-10-14 14:04:49,599 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'resources-app:versions' from /resources-app/dialogs/versions.yaml
+2025-10-14 14:04:49,653 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'security-app:jcrGroup' from /security-app/dialogs/jcrGroup.yaml
+2025-10-14 14:04:49,711 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'security-app:jcrRole' from /security-app/dialogs/jcrRole.yaml
+2025-10-14 14:04:49,722 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'security-app:jcrUser' from /security-app/dialogs/jcrUser.yaml
+2025-10-14 14:04:49,726 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'security-app:move' from /security-app/dialogs/move.yaml
+2025-10-14 14:04:49,733 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'security-app:moveUser' from /security-app/dialogs/moveUser.yaml
+2025-10-14 14:04:49,739 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'security-app:rename' from /security-app/dialogs/rename.yaml
+2025-10-14 14:04:49,741 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:changePageTemplate' from /pages-app/dialogs/changePageTemplate.yaml
+2025-10-14 14:04:49,779 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:chooser' from /pages-app/dialogs/chooser.yaml
+2025-10-14 14:04:49,792 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:componentTemplate' from /pages-app/dialogs/componentTemplate.yaml
+2025-10-14 14:04:49,802 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:createNewComponentWithSelectedComponent' from /pages-app/dialogs/createNewComponentWithSelectedComponent.yaml
+2025-10-14 14:04:49,816 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:createPage' from /pages-app/dialogs/createPage.yaml
+2025-10-14 14:04:49,831 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:move' from /pages-app/dialogs/move.yaml
+2025-10-14 14:04:49,836 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:newComponent' from /pages-app/dialogs/newComponent.yaml
+2025-10-14 14:04:49,838 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:renamePage' from /pages-app/dialogs/renamePage.yaml
+2025-10-14 14:04:49,841 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'pages-app:versions' from /pages-app/dialogs/versions.yaml
+2025-10-14 14:04:49,866 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-core:chooser' from /dam-app-core/dialogs/chooser.yaml
+2025-10-14 14:04:49,871 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-core:multiChooser' from /dam-app-core/dialogs/multiChooser.yaml
+2025-10-14 14:04:49,877 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-jcr:import' from /dam-app-jcr/dialogs/import.yaml
+2025-10-14 14:04:49,882 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-jcr:move' from /dam-app-jcr/dialogs/move.yaml
+2025-10-14 14:04:49,885 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-jcr:rename' from /dam-app-jcr/dialogs/rename.yaml
+2025-10-14 14:04:49,894 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-jcr:upload' from /dam-app-jcr/dialogs/upload.yaml
+2025-10-14 14:04:49,917 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-jcr:uploadAndEdit' from /dam-app-jcr/dialogs/uploadAndEdit.yaml
+2025-10-14 14:04:49,920 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'dam-app-jcr:versions' from /dam-app-jcr/dialogs/versions.yaml
+2025-10-14 14:04:49,923 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mte:pages/pageProperties' from /mte/dialogs/pages/pageProperties.yaml
+2025-10-14 14:04:49,929 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:components/html' from /mtk2/dialogs/components/html.yaml
+2025-10-14 14:04:49,931 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:components/image' from /mtk2/dialogs/components/image.yaml
+2025-10-14 14:04:49,946 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:components/link' from /mtk2/dialogs/components/link.yaml
+2025-10-14 14:04:49,949 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:components/linkList' from /mtk2/dialogs/components/linkList.yaml
+2025-10-14 14:04:49,954 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:components/teaser' from /mtk2/dialogs/components/teaser.yaml
+2025-10-14 14:04:49,958 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:components/textImage' from /mtk2/dialogs/components/textImage.yaml
+2025-10-14 14:04:49,963 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:components/video' from /mtk2/dialogs/components/video.yaml
+2025-10-14 14:04:49,966 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:pages/basic' from /mtk2/dialogs/pages/basic.yaml
+2025-10-14 14:04:49,971 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered dialog 'mtk2:pages/redirect' from /mtk2/dialogs/pages/redirect.yaml
+2025-10-14 14:04:49,985 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/dam-app-jcr/decorations/dam-app-core/dialogs/chooser.yaml] and will be added to [dialogs] registry
+2025-10-14 14:04:50,006 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/dam-app-jcr/decorations/dam-app-core/dialogs/chooser.yaml] to definition provider [[dialog] definition [chooser] with reference id: [dam-app-core:chooser] from module [dam-app-core] at [chooser]]
+2025-10-14 14:04:50,293 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for app definitions
+2025-10-14 14:04:50,380 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'tasks-app' from /tasks-app/apps/tasks-app.yaml
+2025-10-14 14:04:50,444 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'configuration' from /admincentral/apps/configuration.yaml
+2025-10-14 14:04:50,502 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'notifications' from /admincentral/apps/notifications.yaml
+2025-10-14 14:04:50,572 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'definitions-app' from /definitions-app/apps/definitions-app.yaml
+2025-10-14 14:04:50,572 WARN  agnolia.config.source.yaml.YamlConfigurationSource: 0 major and 7 minor problems have been encountered
+2025-10-14 14:04:50,573 WARN  agnolia.config.source.yaml.YamlConfigurationSource: \nSeverity type:   MINOR \nTitle:           definitions-app/subApps/overview/workbench/filters/type: [Definition resolution] - Source data processing problem \nProblem details: Property [emptySelectionAllowed] not found in class [info.magnolia.ui.filteringapp.filter.field.FilterDropdownViewDefinition], property is not assigned
+2025-10-14 14:04:50,573 WARN  agnolia.config.source.yaml.YamlConfigurationSource: \nSeverity type:   MINOR \nTitle:           definitions-app/subApps/overview/workbench/filters/module: [Definition resolution] - Source data processing problem \nProblem details: Property [emptySelectionAllowed] not found in class [info.magnolia.ui.filteringapp.filter.field.FilterDropdownViewDefinition], property is not assigned
+2025-10-14 14:04:50,573 WARN  agnolia.config.source.yaml.YamlConfigurationSource: \nSeverity type:   MINOR \nTitle:           definitions-app/subApps/overview/workbench/filters/origin: [Definition resolution] - Source data processing problem \nProblem details: Property [emptySelectionAllowed] not found in class [info.magnolia.ui.filteringapp.filter.field.FilterDropdownViewDefinition], property is not assigned
+2025-10-14 14:04:50,573 WARN  agnolia.config.source.yaml.YamlConfigurationSource: \nSeverity type:   MINOR \nTitle:           definitions-app/subApps/overview/workbench/filters/severity: [Definition resolution] - Source data processing problem \nProblem details: Property [emptySelectionAllowed] not found in class [info.magnolia.ui.filteringapp.filter.field.FilterDropdownViewDefinition], property is not assigned
+2025-10-14 14:04:50,573 WARN  agnolia.config.source.yaml.YamlConfigurationSource: \nSeverity type:   MINOR \nTitle:           definitions-app/subApps/problems/workbench/filters/type: [Definition resolution] - Source data processing problem \nProblem details: Property [emptySelectionAllowed] not found in class [info.magnolia.ui.filteringapp.filter.field.FilterDropdownViewDefinition], property is not assigned
+2025-10-14 14:04:50,573 WARN  agnolia.config.source.yaml.YamlConfigurationSource: \nSeverity type:   MINOR \nTitle:           definitions-app/subApps/problems/workbench/filters/module: [Definition resolution] - Source data processing problem \nProblem details: Property [emptySelectionAllowed] not found in class [info.magnolia.ui.filteringapp.filter.field.FilterDropdownViewDefinition], property is not assigned
+2025-10-14 14:04:50,573 WARN  agnolia.config.source.yaml.YamlConfigurationSource: \nSeverity type:   MINOR \nTitle:           definitions-app/subApps/problems/workbench/filters/severity: [Definition resolution] - Source data processing problem \nProblem details: Property [emptySelectionAllowed] not found in class [info.magnolia.ui.filteringapp.filter.field.FilterDropdownViewDefinition], property is not assigned
+2025-10-14 14:04:50,689 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'jcr-browser-app' from /jcr-browser/apps/jcr-browser-app.yaml
+2025-10-14 14:04:50,783 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'resources' from /resources-app/apps/resources.yaml
+2025-10-14 14:04:50,902 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'security-app' from /security-app/apps/security-app.yaml
+2025-10-14 14:04:50,917 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'logTools' from /log-tools/apps/logTools.yaml
+2025-10-14 14:04:51,047 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'pages-app' from /pages-app/apps/pages-app.yaml
+2025-10-14 14:04:51,077 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'password-manager' from /password-manager-app/apps/password-manager.yaml
+2025-10-14 14:04:51,083 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'publishing' from /publishing-app/apps/publishing.yaml
+2025-10-14 14:04:51,086 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'dam' from /dam-app-core/apps/dam.yaml
+2025-10-14 14:04:51,099 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered app 'categories-app' from /categories-app/apps/categories-app.yaml
+2025-10-14 14:04:51,109 INFO  ource.decoration.YamlDecorationConfigurationSource: File based definition decorator resolved from [/dam-app-jcr/decorations/dam-assets-app/apps/dam.subApps.yaml] and will be added to [apps] registry
+2025-10-14 14:04:51,186 INFO  ce.yaml.decoration.YamlDefinitionDecoratorDelegate: Applied YAML file based decorator from [/dam-app-jcr/decorations/dam-assets-app/apps/dam.subApps.yaml] to definition provider [[app] definition [dam] with reference id: [dam] from module [dam-app-core] at [dam]]
+2025-10-14 14:04:51,216 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module ui-mediaeditor
+2025-10-14 14:04:51,219 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for media-editor definitions
+2025-10-14 14:04:51,300 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered media-editor 'ui-mediaeditor:image' from /ui-mediaeditor/mediaEditors/image.yaml
+2025-10-14 14:04:51,310 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module rest-client
+2025-10-14 14:04:51,314 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for rest-client definitions
+2025-10-14 14:04:51,337 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module ui-framework
+2025-10-14 14:04:51,337 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module scheduler
+2025-10-14 14:04:51,381 INFO  info.magnolia.module.scheduler.SchedulerModule    : Job cleanTempFiles added [0 0 0/12 1/1 * ? *]. Will fire for the first time on Mi. Okt. 15 at 00:00:00 MESZ 2025
+2025-10-14 14:04:51,382 INFO  info.magnolia.module.scheduler.SchedulerModule    : Job configScan added [0 0 0 * * ?]. Will fire for the first time on Mi. Okt. 15 at 00:00:00 MESZ 2025
+2025-10-14 14:04:51,382 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module site
+2025-10-14 14:04:51,384 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for site definitions
+2025-10-14 14:04:51,426 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered site 'fallback' from /spa-lm/sites/fallback.yaml
+2025-10-14 14:04:51,436 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module magnolia-usage-metrics
+2025-10-14 14:04:51,436 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module site-themes
+2025-10-14 14:04:51,438 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for theme definitions
+2025-10-14 14:04:51,456 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module task-management
+2025-10-14 14:04:51,494 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module admincentral
+2025-10-14 14:04:51,541 INFO  ource.yaml.AbstractFileResourceConfigurationSource: Setting up YamlConfigurationSource for message-view definitions
+2025-10-14 14:04:51,561 INFO  agnolia.config.source.yaml.YamlConfigurationSource: Registered message-view 'admincentral:default' from /admincentral/messageViews/default.yaml
+2025-10-14 14:04:51,571 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module ui-admincentral
+2025-10-14 14:04:51,579 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module content-importer
+2025-10-14 14:04:51,579 INFO  fo.magnolia.content.observer.ContentImporterModule: Content bootstrap directory is not defined with property of 'magnolia.content.bootstrap.dir' in magnolia.properties file, therefore observation is not started.
+2025-10-14 14:04:51,579 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module mail
+2025-10-14 14:04:51,579 INFO  info.magnolia.module.ModuleManagerImpl            : Starting module categorization
+2025-10-14 14:04:51,594 INFO  info.magnolia.commands.CommandsManager            : Catalog [default] registered: [info.magnolia.commands.MgnlCatalog: importZip, cleanTempFiles]
+2025-10-14 14:04:51,606 INFO  info.magnolia.commands.CommandsManager            : Catalog [cache] registered: [info.magnolia.commands.MgnlCatalog: flushNamedCache, flushByUUID, flushAll]
+2025-10-14 14:04:51,610 INFO  info.magnolia.commands.CommandsManager            : Adding new command [sendMail] to already registered catalog [default]...
+2025-10-14 14:04:51,617 INFO  info.magnolia.commands.CommandsManager            : Catalog [categorization] registered: [info.magnolia.commands.MgnlCatalog: generateCategories, removeCategories]
+2025-10-14 14:04:51,660 INFO  info.magnolia.commands.CommandsManager            : Adding new command [exportYaml] to already registered catalog [default]...
+2025-10-14 14:04:51,660 INFO  info.magnolia.commands.CommandsManager            : Adding new command [import] to already registered catalog [default]...
+2025-10-14 14:04:51,661 INFO  info.magnolia.commands.CommandsManager            : Adding new command [markAsDeleted] to already registered catalog [default]...
+2025-10-14 14:04:51,661 INFO  info.magnolia.commands.CommandsManager            : Adding new command [restorePreviousVersion] to already registered catalog [default]...
+2025-10-14 14:04:51,661 INFO  info.magnolia.commands.CommandsManager            : Adding new command [export] to already registered catalog [default]...
+2025-10-14 14:04:51,661 INFO  info.magnolia.commands.CommandsManager            : Adding new command [delete] to already registered catalog [default]...
+2025-10-14 14:04:51,665 INFO  info.magnolia.commands.CommandsManager            : Catalog [pages] registered: [info.magnolia.commands.MgnlCatalog: markAsDeleted]
+2025-10-14 14:04:51,669 INFO  info.magnolia.commands.CommandsManager            : Adding new command [configScan] to already registered catalog [default]...
+2025-10-14 14:04:51,672 INFO  info.magnolia.commands.CommandsManager            : Catalog [resources] registered: [info.magnolia.commands.MgnlCatalog: versionResources]
+2025-10-14 14:04:51,680 INFO  info.magnolia.commands.CommandsManager            : Adding new command [unpublish] to already registered catalog [default]...
+2025-10-14 14:04:51,680 INFO  info.magnolia.commands.CommandsManager            : Adding new command [publish] to already registered catalog [default]...
+2025-10-14 14:04:51,681 INFO  info.magnolia.commands.CommandsManager            : Adding new command [activate] to already registered catalog [default]...
+2025-10-14 14:04:51,681 INFO  info.magnolia.commands.CommandsManager            : Adding new command [deactivate] to already registered catalog [default]...
+2025-10-14 14:04:51,687 INFO  info.magnolia.commands.CommandsManager            : Catalog [versioned] registered: [info.magnolia.commands.MgnlCatalog: unpublish, publish, activate, deactivate]
+2025-10-14 14:04:52,002 INFO  info.magnolia.cms.i18n.DefaultMessagesManager     : Loading i18n configuration - /server/i18n/system
+2025-10-14 14:04:52,016 INFO  info.magnolia.cms.i18n.DefaultMessagesManager     : Registering event listener for i18n
+2025-10-14 14:04:52,019 INFO  info.magnolia.cms.beans.config.MIMEMapping        : Initializing MIMEMapping from /server/MIMEMapping
+2025-10-14 14:04:52,059 INFO  info.magnolia.cms.beans.config.MIMEMapping        : Registering event listener for MIMEMapping
+2025-10-14 14:04:52,060 INFO  info.magnolia.cms.beans.config.ConfigLoader       : Configuration loaded (took 24 seconds)
+2025-10-14 14:04:52,588 INFO  info.magnolia.cms.filters.FilterManagerImpl       : Initializing filters
+2025-10-14 14:04:52,589 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [context]
+2025-10-14 14:04:52,594 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [contentType]
+2025-10-14 14:04:52,594 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [multipartRequest]
+2025-10-14 14:04:52,594 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [unicodeNormalization]
+2025-10-14 14:04:52,594 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [csrfTokenSecurity]
+2025-10-14 14:04:52,594 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [csrfLogin]
+2025-10-14 14:04:52,594 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [csrfAuthenticated]
+2025-10-14 14:04:52,594 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [login]
+2025-10-14 14:04:52,594 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [publishing]
+2025-10-14 14:04:52,594 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [gzip]
+2025-10-14 14:04:52,594 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [channel]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [siteMerge]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [trustedProxyHeaders]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [logout]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [securityCallback]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [csrfSecurity]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [cors]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [internal]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [project]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [ipSecurity]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [uriSecurity]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [range]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [i18n]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [cache]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [virtualURI]
+2025-10-14 14:04:52,595 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [servlets]
+2025-10-14 14:04:52,596 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [Wrapper for DamDownloadServlet servlet]
+2025-10-14 14:04:52,597 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [Wrapper for RestDispatcherServlet servlet]
+2025-10-14 14:04:52,949 INFO  info.magnolia.rest.RestDispatcherServlet          : Endpoint delivery/pages_v1 is registered with base path: [context]/delivery/pages/v1
+2025-10-14 14:04:52,953 INFO  info.magnolia.rest.RestDispatcherServlet          : Endpoint templateAnnotations/templateAnnotationEndpoint is registered with base path: [context]/template-annotations/v1
+2025-10-14 14:04:52,955 INFO  info.magnolia.rest.RestDispatcherServlet          : Endpoint delivery/pagenav_v1 is registered with base path: [context]/delivery/pagenav/v1
+2025-10-14 14:04:52,958 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [Wrapper for ImagingServlet servlet]
+2025-10-14 14:04:52,959 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [Wrapper for ResourcesServlet servlet]
+2025-10-14 14:04:52,960 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [Wrapper for Admincentral servlet]
+2025-10-14 14:04:53,455 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [Wrapper for VaadinStatic servlet]
+2025-10-14 14:04:53,464 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [Wrapper for Admincentral-m5 servlet]
+2025-10-14 14:04:53,480 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [cms]
+2025-10-14 14:04:53,480 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [repositoryMapping]
+2025-10-14 14:04:53,480 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [contentSecurity]
+2025-10-14 14:04:53,480 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [aggregator]
+2025-10-14 14:04:53,480 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [modelExecution]
+2025-10-14 14:04:53,480 INFO  info.magnolia.cms.filters.CompositeFilter         : Initializing filter [rendering]
+14-Oct-2025 14:04:53.485 INFORMATION [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaPublic] has finished in [33.616] ms
+14-Oct-2025 14:04:53.488 INFORMATION [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+14-Oct-2025 14:04:53.505 INFORMATION [main] org.apache.catalina.startup.Catalina.start Server startup in [79088] milliseconds
+2025-10-14 14:05:32,646 INFO  fo.magnolia.i18nsystem.DefaultMessageBundlesLoader: \n------------------------------------\nDuplicated keys found while loading message bundles from ./mgnl-i18n :\n------------------------------------\nNumber of duplicates based on key pattern <key>_<locale>_<bundle-url>: 219\nNumber of duplicates based on key pattern <key>_<locale>: 218\nNumber of duplicates based on key pattern <key>: 161\nTo get more details concerning the keys, raise the log level to 'DEBUG' for info.magnolia.i18nsystem.DefaultMessageBundlesLoader.\nIf you encounter a large number of duplicates, it's possible that you are running in a development environment where you have multiple copies of the web-apps in the overlays folder of your web-app.\nURLs of the affected files creating duplicate entries:\nLayeredResource{path='/lang-cs/i18n/ui-admincentral/pulse/ui-admincentral-pulse-messages_cs.properties', layeredResources=[ClasspathResource{origin=classpath,path=/lang-cs/i18n/ui-admincentral/pulse/ui-admincentral-pulse-messages_cs.properties,file}]}\nLayeredResource{path='/lang-cs/i18n/ui-admincentral/ui-admincentral-messages_cs.properties', layeredResources=[ClasspathResource{origin=classpath,path=/lang-cs/i18n/ui-admincentral/ui-admincentral-messages_cs.properties,file}]}\nLayeredResource{path='/mgnl-i18n/messages-app/app-messages-messages_ja.properties', layeredResources=[ClasspathResource{origin=classpath,path=/mgnl-i18n/messages-app/app-messages-messages_ja.properties,file}]}\nLayeredResource{path='/mgnl-i18n/standard-templating-kit/app-stkTemplateDefsApp-messages_de.properties', layeredResources=[ClasspathResource{origin=classpath,path=/mgnl-i18n/standard-templating-kit/app-stkTemplateDefsApp-messages_de.properties,file}]}\nLayeredResource{path='/mgnl-i18n/standard-templating-kit/shellapp-app-launcher-stk-messages_de.properties', layeredResources=[ClasspathResource{origin=classpath,path=/mgnl-i18n/standard-templating-kit/shellapp-app-launcher-stk-messages_de.properties,file}]}\nLayeredResource{path='/mgnl-i18n/ui-admincentral/shellapp-app-launcher-messages_ja.properties', layeredResources=[ClasspathResource{origin=classpath,path=/mgnl-i18n/ui-admincentral/shellapp-app-launcher-messages_ja.properties,file}]}\nLayeredResource{path='/mgnl-i18n/ui-admincentral/ui-admincentral-messages_ko.properties', layeredResources=[ClasspathResource{origin=classpath,path=/mgnl-i18n/ui-admincentral/ui-admincentral-messages_ko.properties,file}]}\nLayeredResource{path='/mgnl-i18n/workflow/workflow-messages_ko.properties', layeredResources=[ClasspathResource{origin=classpath,path=/mgnl-i18n/workflow/workflow-messages_ko.properties,file}]}\nLayeredResource{path='/mgnl-i18n/workflow/workflow-messages_zh_CN.properties', layeredResources=[ClasspathResource{origin=classpath,path=/mgnl-i18n/workflow/workflow-messages_zh_CN.properties,file}]}\nLayeredResource{path='/password-manager-core/i18n/magnolia-password-manager-core_en.properties', layeredResources=[ClasspathResource{origin=classpath,path=/password-manager-core/i18n/magnolia-password-manager-core_en.properties,file}]}\nLayeredResource{path='/personalization-pages/i18n/personalization-pages_de.properties', layeredResources=[ClasspathResource{origin=classpath,path=/personalization-pages/i18n/personalization-pages_de.properties,file}]}\nLayeredResource{path='/publishing-app/i18n/publishing-app-messages_de.properties', layeredResources=[ClasspathResource{origin=classpath,path=/publishing-app/i18n/publishing-app-messages_de.properties,file}]}\nLayeredResource{path='/publishing-app/i18n/publishing-app-messages_es.properties', layeredResources=[ClasspathResource{origin=classpath,path=/publishing-app/i18n/publishing-app-messages_es.properties,file}]}\nLayeredResource{path='/publishing-app/i18n/publishing-app-messages_fr.properties', layeredResources=[ClasspathResource{origin=classpath,path=/publishing-app/i18n/publishing-app-messages_fr.properties,file}]}\nLayeredResource{path='/travel-demo-multisite/i18n/module-travel-demo-multisite-messages_ko.properties', layeredResources=[ClasspathResource{origin=classpath,path=/travel-demo-multisite/i18n/module-travel-demo-multisite-messages_ko.properties,file}]}\nLayeredResource{path='/travel-demo/i18n/module-travel-demo-messages_ko.properties', layeredResources=[ClasspathResource{origin=classpath,path=/travel-demo/i18n/module-travel-demo-messages_ko.properties,file}]}\nLayeredResource{path='/ui-admincentral/i18n/ui-admincentral-messages_en.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-admincentral/i18n/ui-admincentral-messages_en.properties,file}]}\nLayeredResource{path='/ui-form/i18n/module-ui-form-backend_en.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-form/i18n/module-ui-form-backend_en.properties,file}]}\nLayeredResource{path='/ui-framework-core/i18n/ui-framework_de.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-core/i18n/ui-framework_de.properties,file}]}\nLayeredResource{path='/ui-framework-core/i18n/ui-framework_en.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-core/i18n/ui-framework_en.properties,file}]}\nLayeredResource{path='/ui-framework-core/i18n/ui-framework_es.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-core/i18n/ui-framework_es.properties,file}]}\nLayeredResource{path='/ui-framework-core/i18n/ui-framework_fr.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-core/i18n/ui-framework_fr.properties,file}]}\nLayeredResource{path='/ui-framework-core/i18n/ui-framework_it.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-core/i18n/ui-framework_it.properties,file}]}\nLayeredResource{path='/ui-framework-core/i18n/ui-framework_ja.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-core/i18n/ui-framework_ja.properties,file}]}\nLayeredResource{path='/ui-framework-jcr/i18n/ui-framework-jcr_de.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-jcr/i18n/ui-framework-jcr_de.properties,file}]}\nLayeredResource{path='/ui-framework-jcr/i18n/ui-framework-jcr_en.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-jcr/i18n/ui-framework-jcr_en.properties,file}]}\nLayeredResource{path='/ui-framework-jcr/i18n/ui-framework-jcr_ja.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-jcr/i18n/ui-framework-jcr_ja.properties,file}]}\n------------------------------------
+2025-10-14 14:05:32,648 INFO  fo.magnolia.i18nsystem.DefaultMessageBundlesLoader: Starting monitoring of info.magnolia.resourceloader.layered.LayeredResourceOrigin@c20b757 to load translation files
+2025-10-14 14:05:39,447 INFO  fo.magnolia.i18nsystem.DefaultMessageBundlesLoader: \n------------------------------------\nDuplicated keys found while loading message bundles from ./mgnl-i18n :\n------------------------------------\nNumber of duplicates based on key pattern <key>_<locale>_<bundle-url>: 219\nNumber of duplicates based on key pattern <key>_<locale>: 218\nNumber of duplicates based on key pattern <key>: 161\nTo get more details concerning the keys, raise the log level to 'DEBUG' for info.magnolia.i18nsystem.DefaultMessageBundlesLoader.\nIf you encounter a large number of duplicates, it's possible that you are running in a development environment where you have multiple copies of the web-apps in the overlays folder of your web-app.\nURLs of the affected files creating duplicate entries:\nLayeredResource{path='/lang-cs/i18n/ui-admincentral/pulse/ui-admincentral-pulse-messages_cs.properties', layeredResources=[ClasspathResource{origin=classpath,path=/lang-cs/i18n/ui-admincentral/pulse/ui-admincentral-pulse-messages_cs.properties,file}]}\nLayeredResource{path='/lang-cs/i18n/ui-admincentral/ui-admincentral-messages_cs.properties', layeredResources=[ClasspathResource{origin=classpath,path=/lang-cs/i18n/ui-admincentral/ui-admincentral-messages_cs.properties,file}]}\nLayeredResource{path='/mgnl-i18n/messages-app/app-messages-messages_ja.properties', layeredResources=[ClasspathResource{origin=classpath,path=/mgnl-i18n/messages-app/app-messages-messages_ja.properties,file}]}\nLayeredResource{path='/mgnl-i18n/standard-templating-kit/app-stkTemplateDefsApp-messages_de.properties', layeredResources=[ClasspathResource{origin=classpath,path=/mgnl-i18n/standard-templating-kit/app-stkTemplateDefsApp-messages_de.properties,file}]}\nLayeredResource{path='/mgnl-i18n/standard-templating-kit/shellapp-app-launcher-stk-messages_de.properties', layeredResources=[ClasspathResource{origin=classpath,path=/mgnl-i18n/standard-templating-kit/shellapp-app-launcher-stk-messages_de.properties,file}]}\nLayeredResource{path='/mgnl-i18n/ui-admincentral/shellapp-app-launcher-messages_ja.properties', layeredResources=[ClasspathResource{origin=classpath,path=/mgnl-i18n/ui-admincentral/shellapp-app-launcher-messages_ja.properties,file}]}\nLayeredResource{path='/mgnl-i18n/ui-admincentral/ui-admincentral-messages_ko.properties', layeredResources=[ClasspathResource{origin=classpath,path=/mgnl-i18n/ui-admincentral/ui-admincentral-messages_ko.properties,file}]}\nLayeredResource{path='/mgnl-i18n/workflow/workflow-messages_ko.properties', layeredResources=[ClasspathResource{origin=classpath,path=/mgnl-i18n/workflow/workflow-messages_ko.properties,file}]}\nLayeredResource{path='/mgnl-i18n/workflow/workflow-messages_zh_CN.properties', layeredResources=[ClasspathResource{origin=classpath,path=/mgnl-i18n/workflow/workflow-messages_zh_CN.properties,file}]}\nLayeredResource{path='/password-manager-core/i18n/magnolia-password-manager-core_en.properties', layeredResources=[ClasspathResource{origin=classpath,path=/password-manager-core/i18n/magnolia-password-manager-core_en.properties,file}]}\nLayeredResource{path='/personalization-pages/i18n/personalization-pages_de.properties', layeredResources=[ClasspathResource{origin=classpath,path=/personalization-pages/i18n/personalization-pages_de.properties,file}]}\nLayeredResource{path='/publishing-app/i18n/publishing-app-messages_de.properties', layeredResources=[ClasspathResource{origin=classpath,path=/publishing-app/i18n/publishing-app-messages_de.properties,file}]}\nLayeredResource{path='/publishing-app/i18n/publishing-app-messages_es.properties', layeredResources=[ClasspathResource{origin=classpath,path=/publishing-app/i18n/publishing-app-messages_es.properties,file}]}\nLayeredResource{path='/publishing-app/i18n/publishing-app-messages_fr.properties', layeredResources=[ClasspathResource{origin=classpath,path=/publishing-app/i18n/publishing-app-messages_fr.properties,file}]}\nLayeredResource{path='/travel-demo-multisite/i18n/module-travel-demo-multisite-messages_ko.properties', layeredResources=[ClasspathResource{origin=classpath,path=/travel-demo-multisite/i18n/module-travel-demo-multisite-messages_ko.properties,file}]}\nLayeredResource{path='/travel-demo/i18n/module-travel-demo-messages_ko.properties', layeredResources=[ClasspathResource{origin=classpath,path=/travel-demo/i18n/module-travel-demo-messages_ko.properties,file}]}\nLayeredResource{path='/ui-admincentral/i18n/ui-admincentral-messages_en.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-admincentral/i18n/ui-admincentral-messages_en.properties,file}]}\nLayeredResource{path='/ui-form/i18n/module-ui-form-backend_en.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-form/i18n/module-ui-form-backend_en.properties,file}]}\nLayeredResource{path='/ui-framework-core/i18n/ui-framework_de.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-core/i18n/ui-framework_de.properties,file}]}\nLayeredResource{path='/ui-framework-core/i18n/ui-framework_en.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-core/i18n/ui-framework_en.properties,file}]}\nLayeredResource{path='/ui-framework-core/i18n/ui-framework_es.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-core/i18n/ui-framework_es.properties,file}]}\nLayeredResource{path='/ui-framework-core/i18n/ui-framework_fr.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-core/i18n/ui-framework_fr.properties,file}]}\nLayeredResource{path='/ui-framework-core/i18n/ui-framework_it.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-core/i18n/ui-framework_it.properties,file}]}\nLayeredResource{path='/ui-framework-core/i18n/ui-framework_ja.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-core/i18n/ui-framework_ja.properties,file}]}\nLayeredResource{path='/ui-framework-jcr/i18n/ui-framework-jcr_de.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-jcr/i18n/ui-framework-jcr_de.properties,file}]}\nLayeredResource{path='/ui-framework-jcr/i18n/ui-framework-jcr_en.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-jcr/i18n/ui-framework-jcr_en.properties,file}]}\nLayeredResource{path='/ui-framework-jcr/i18n/ui-framework-jcr_ja.properties', layeredResources=[ClasspathResource{origin=classpath,path=/ui-framework-jcr/i18n/ui-framework-jcr_ja.properties,file}]}\n------------------------------------
+2025-10-14 14:05:39,448 INFO  fo.magnolia.i18nsystem.DefaultMessageBundlesLoader: Starting monitoring of info.magnolia.resourceloader.layered.LayeredResourceOrigin@14ef7dd3 to load translation files
+2025-10-14 14:05:47,799 WARN  info.magnolia.ui.framework.ioc.UiComponentProvider: Attempted to cache a UIComponent (PageDetailSubApp) instance in bean store containing another UIComponent (View)
+14-Oct-2025 14:07:34.068 WARNUNG [http-nio-8080-exec-7] com.vaadin.event.EventRouter.addListener Adding listeners with type Object is deprecated, event listener should extend SerializableEventListener
+14-Oct-2025 14:07:34.238 WARNUNG [http-nio-8080-exec-7] com.vaadin.event.EventRouter.addListener Adding listeners with type Object is deprecated, event listener should extend SerializableEventListener

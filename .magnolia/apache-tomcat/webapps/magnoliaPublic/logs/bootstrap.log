@@ -1,0 +1,20 @@
+INFO  14.10.2025 14:04:45  Trying to initialize repositories from: \n    /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaPublic/WEB-INF/bootstrap/public\n    /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaPublic/WEB-INF/bootstrap/common
+INFO  14.10.2025 14:04:45  Repository [imaging] has been initialized.
+INFO  14.10.2025 14:04:45  Repository [magnolia-mgnlSystem] has been initialized.
+INFO  14.10.2025 14:04:45  Trying to import content from 1 files into repository [website]
+INFO  14.10.2025 14:04:45  Repository [website] has been initialized.
+INFO  14.10.2025 14:04:45  Repository [category] has been initialized.
+INFO  14.10.2025 14:04:45  Repository [users] has been initialized.
+INFO  14.10.2025 14:04:45  Repository [resources] has been initialized.
+INFO  14.10.2025 14:04:45  Repository [config] has been initialized.
+INFO  14.10.2025 14:04:45  Trying to import content from 1 files into repository [dam]
+INFO  14.10.2025 14:04:45  Repository [dam] has been initialized.
+INFO  14.10.2025 14:04:45  Repository [userroles] has been initialized.
+INFO  14.10.2025 14:04:45  Repository [scripts] has been initialized.
+INFO  14.10.2025 14:04:45  Repository [messages] has been initialized.
+INFO  14.10.2025 14:04:45  Repository [tasks] has been initialized.
+INFO  14.10.2025 14:04:45  Repository [keystore] has been initialized.
+INFO  14.10.2025 14:04:45  Repository [magnolia-mgnlVersion] has been initialized.
+INFO  14.10.2025 14:04:45  Repository [default] has been initialized.
+INFO  14.10.2025 14:04:45  Repository [profiles] has been initialized.
+INFO  14.10.2025 14:04:45  Repository [usergroups] has been initialized.

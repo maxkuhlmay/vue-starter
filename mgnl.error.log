@@ -1,0 +1,71 @@
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: The project will be created in the current working directory
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Starting download from: https://bitbucket.org/magnolia-cms/vue-starter/get/main.zip
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Starting download from: https://bitbucket.org/magnolia-cms/common-lm/get/main.zip
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Starting download from: https://bitbucket.org/magnolia-cms/community-lm/get/6.3.zip
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Retrieving download URL from: https://nexus.magnolia-cms.com/service/rest/v1/search/assets?sort=version&repository=public&maven.groupId=info.magnolia.tomcat.barebone&maven.artifactId=magnolia-tomcat-barebone&maven.extension=zip
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Starting download from: https://nexus.magnolia-cms.com/repository/public/info/magnolia/tomcat/barebone/magnolia-tomcat-barebone/1.2.40/magnolia-tomcat-barebone-1.2.40.zip
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Retrieving download URL from: https://nexus.magnolia-cms.com/service/rest/v1/search/assets?sort=version&repository=public&maven.groupId=info.magnolia.bundle&maven.artifactId=magnolia-community-webapp&maven.extension=war
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Starting download from: https://nexus.magnolia-cms.com/repository/public/info/magnolia/bundle/magnolia-community-webapp/6.3.16/magnolia-community-webapp-6.3.16.war
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Created "microprofile-config.properties" at: /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/config/default/microprofile-config.properties
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Starting download from: https://bitbucket.org/magnolia-cms/demo-content/get/ce.zip
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: [32m[1m✅ Found existing "light-modules" directory at: "/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/light-modules"[22m[39m
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 warn: File "/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/ROOT/WEB-INF/config/default/magnolia.properties" not found; skipping configuration
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Set "magnolia.resources.dir" to: "${magnolia.home}/../../../../light-modules" in "/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/config/default/magnolia.properties"
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Set "magnolia.update.auto" to: "true" in "/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/config/default/magnolia.properties"
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Set "magnolia.develop" to: "true" in "/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/config/default/magnolia.properties"
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Set "magnolia.graphql.introspection.enabled" to: "true" in "/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/config/default/magnolia.properties"
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Set "magnolia.personalization.rest.allowVariants" to: "true" in "/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/config/default/magnolia.properties"
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 warn: File "/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/webapps/magnoliaPublic/WEB-INF/config/default/magnolia.properties" not found; skipping configuration
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Added "mgnl" script to package.json
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 warn: Changed 'type' property to "module" in "package.json"
+[@magnolia/cli@5.2.0] 2025-10-14T14:00:08.293+02:00 info: We collect anonymised data to improve your experience.
+Data include the names and versions of used commands, Magnolia CLI version, Node.js version and OS information.
+We use this data to prioritize further development of the tool.
+All collected data are collected anonymously and not tied to any individual
+.No personal information is collected.
+[AddPlugin@5.2.0] 2025-10-14T14:00:09.203+02:00 info: Installing @magnolia/cli-start-plugin...
+[AddPlugin@5.2.0] 2025-10-14T14:00:09.203+02:00 info: Package @magnolia/cli-start-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-14T14:00:09.203+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-14T14:00:09.203+02:00 info: Added new plugin: "StartPlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-14T14:00:09.203+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[AddPlugin@5.2.0] 2025-10-14T14:00:13.189+02:00 info: Installing @magnolia/cli-create-light-module-plugin...
+[AddPlugin@5.2.0] 2025-10-14T14:00:13.189+02:00 info: Package @magnolia/cli-create-light-module-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-14T14:00:13.189+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-14T14:00:13.189+02:00 info: Added new plugin: "CreateLightModulePlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-14T14:00:13.189+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[AddPlugin@5.2.0] 2025-10-14T14:00:17.118+02:00 info: Installing @magnolia/cli-create-app-plugin...
+[AddPlugin@5.2.0] 2025-10-14T14:00:17.118+02:00 info: Package @magnolia/cli-create-app-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-14T14:00:17.118+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-14T14:00:17.118+02:00 info: Added new plugin: "CreateAppPlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-14T14:00:17.118+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[AddPlugin@5.2.0] 2025-10-14T14:00:22.288+02:00 info: Installing @magnolia/cli-create-content-type-plugin...
+[AddPlugin@5.2.0] 2025-10-14T14:00:22.288+02:00 info: Package @magnolia/cli-create-content-type-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-14T14:00:22.288+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-14T14:00:22.288+02:00 info: Added new plugin: "CreateContentTypePlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-14T14:00:22.288+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[AddPlugin@5.2.0] 2025-10-14T14:00:26.105+02:00 info: Installing @magnolia/cli-create-virtual-uri-plugin...
+[AddPlugin@5.2.0] 2025-10-14T14:00:26.105+02:00 info: Package @magnolia/cli-create-virtual-uri-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-14T14:00:26.105+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-14T14:00:26.105+02:00 info: Added new plugin: "CreateVirtualUriPlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-14T14:00:26.105+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[AddPlugin@5.2.0] 2025-10-14T14:00:29.898+02:00 info: Installing @magnolia/cli-create-component-plugin...
+[AddPlugin@5.2.0] 2025-10-14T14:00:29.898+02:00 info: Package @magnolia/cli-create-component-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-14T14:00:29.898+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-14T14:00:29.898+02:00 info: Added new plugin: "CreateComponentPlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-14T14:00:29.898+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[AddPlugin@5.2.0] 2025-10-14T14:00:37.259+02:00 info: Installing @magnolia/cli-create-page-plugin...
+[AddPlugin@5.2.0] 2025-10-14T14:00:37.259+02:00 info: Package @magnolia/cli-create-page-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-14T14:00:37.259+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-14T14:00:37.259+02:00 info: Added new plugin: "CreatePagePlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-14T14:00:37.259+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Project successfully downloaded
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Run "npm run mgnl" to see the list of registered commands
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: Start the project using: "npm run mgnl -- start"
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: If the "StartPlugin" is not available, install it using: "npm run mgnl -- add-plugin @magnolia/cli-start-plugin"
+[JumpstartPlugin@1.1.5] 2025-10-14T13:58:53.399+02:00 info: For additional plugins and features, refer to the Magnolia CLI documentation: https://docs.magnolia-cms.com/magnolia-cli
+[@magnolia/cli@5.2.0] 2025-10-14T14:03:32.603+02:00 warn: Couldn't send analytics.
+[StartPlugin@1.0.4] 2025-10-14T14:03:32.746+02:00 info: Using light modules path "/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/light-modules" set by global argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-14T14:03:32.746+02:00 info: Using tomcat path "/home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat" set by plugin argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-14T14:03:32.746+02:00 info: Starting Magnolia located at: /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat
+[StartPlugin@1.0.4] 2025-10-14T14:03:32.746+02:00 info: Press CTRL+C to terminate the process
+[StartPlugin@1.0.4] 2025-10-14T14:03:32.746+02:00 info: Displaying log activity from: /home/maxkuhlmay/Projekte/Repositories/magnolia_caas/.magnolia/apache-tomcat/logs/catalina.out
